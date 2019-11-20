@@ -1,12 +1,6 @@
--- English --
-
-We welcome contributors from everywhere. Please contact us to join the team :
-* Human first
-Let's grab a coffee, meet for an aperitif, during an event or a visio and start to know each others.
-we use [Riot/Matrix](https://riot.im/app/#/room/#semapps:matrix.virtual-assembly.org) to communicate or email ontact(at)assemblee-virtuelle.org  
-
--- French --
 Nous accueillons joyeusement les contributrices et contributeurs de tout horizon - et on accueil aussi des stagiaires :)
+
+Pour nous rejoindre, nous adoptions [les mêmes pratiques que l'Assemblée Virtuelle](https://www.virtual-assembly.org/rejoignez-nous/)
 
 * L’humain d’abord
 Prenons un café, retrouvons nous à l’apéro, lors d’un événement ou en visio, et apprenons à nous connaître !
