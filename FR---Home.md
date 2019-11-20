@@ -1,17 +1,3 @@
--- English --
-
-Welcome to the semapps wiki!
-
-SemApps is an open source projet which aim to **ease data storage, filtering and display**.
-SemApps means Semantinc App thus storage and filtering are ontology driven
-
-You'll find here some guide lines about who we are and how we work. Most of the documentation is in french, would you need any specific translation, please let us know !
-
-More information about the team : http://www.virtual-assembly.org/
-
-
--- Français --
-
 Bienvenue sur le wiki de semapps!
 
 Vous trouverez ici les détails sur le projet, qui nous sommes et comment nous travaillons.
