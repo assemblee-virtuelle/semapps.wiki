@@ -11,11 +11,13 @@ SemApps est un projet open source qui vise à  permettre à une communauté d'ut
 
 Un cas d'usage typique de SemApps est la description d'une communauté d'acteurs, de ressources, de projets et d'initiatives.
 
+SemApps est un projet hébergé par une association : [l'Assemblée Virtuelle](Welcome to the semapps wiki!)
+
 ### Contributeurs
-- Simon
-- Sébastien
-- Niko
-- Guillaume
-- Pierre
-- Gabriel
+- Simon (DEV)
+- Sébastien (DEV)
+- Niko (DEV)
+- Guillaume (Produit)
+- Pierre (Produit)
+- Gabriel (Produit)
 - toi ?
