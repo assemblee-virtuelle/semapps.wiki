@@ -51,4 +51,11 @@ Ils testent le logiciel et les demande de push. Leur validation est nécessaire 
 
 # Modèle juridique et financier
 Les contributions se font sous la forme du bénévolat pour le moment.
-Des contributions financières sont attendues
+Des contributions financières sont attendues par des projets, le portage est à définir
+
+## Modèle technologique
+2 piliers :
+- Le logiciel libre: nous croyons au code libre et à l'économie de la contribution. Tous nos développements seront open source en licence Apache2.
+- L'interopérabilité des données: nous croyons à la puissance de la distrubtion et à une répartition plus équilibrée des données.
+
+Vous trouverez les détails technologiques dans l'architecture et les spécifications
