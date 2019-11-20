@@ -1,6 +1,5 @@
-La gouvernance de SemApps est indiqué dans son code social.
+La gouvernance de SemApps est indiqué dans son [code social](https://hackmd.lescommuns.org/OwRgTAhiCsIAwFoAcYAsBjBqCcYkIgCNCBmBAUwDMly9LgJL4g==?both#sp%C3%A9cifications-techniques).
 Les décisions sont référencées ici
-
 
 2019/11/20 :
 - SemApps est composé de 3 briques : Database - MiddleWare - Front Office
