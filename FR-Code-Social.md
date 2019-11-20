@@ -40,7 +40,7 @@ La modification de ce code social se fait sur la base du consentement lorsqu'un 
 
 ## Le rôle dev / tech 
 Ce sont les développeurs. Ils ont la responsabilité et l'autonomie de choisir les technologies qui leur conviennent.
-Ils font aussi les révues de code nécessaire pour accepter les push request.
+Ils font aussi les revues de code nécessaire pour accepter les push request.
 
 ## Le rôle produit
 Ce sont les designers du produit. Ils rédigent les fonctionnalités, récoltent le feedback.
@@ -52,6 +52,9 @@ Ils testent le logiciel et les demande de push. Leur validation est nécessaire 
 # Modèle juridique et financier
 Les contributions se font sous la forme du bénévolat pour le moment.
 Des contributions financières sont attendues par des projets, le portage est à définir
+
+## Licence
+Nous avons fait le choix de la licence [Apache 2](https://www.apache.org/licenses/LICENSE-2.0) 
 
 ## Modèle technologique
 2 piliers :
