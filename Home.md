@@ -4,6 +4,3 @@ Welcome to the semapps wiki!
 
  - [[Sprint SemApps 16 juillet 2020]]
 
-## Doc
-
- - [[Coographie]]
