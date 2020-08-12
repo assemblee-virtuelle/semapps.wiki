@@ -18,12 +18,17 @@ _Coographie_ est la suite du projet semapps.virtual-assembly.org qui a été le 
 
 SemappsV2 est une refonte technologique complète (NodeJs + web component à la place de Scala + Synphony) et _Coographie_ est un exemple d'utilisation de cette nouvelle version sans en reprendre le nom pour ne pas confondre l'outil technique de son application.
 
-## Le Nom
+## La signification
 
-Coographie est un nom de code et n'a pas vocation à être perenne.
+Coographie est le nom d'une configuration de [SemApps] qui permet d'installer facilement un serveur de la technologie [SemApps] pour faire de la cartographie (projet-acteur-ressource) de manière distribuée.
 
-## Travaux en cours
+## Dépôt
 
-[Lien][1] vers la carte où les travaux sont en cours dans [GitHub][1].
+Le dépôt du développement de _Coographie_ est situé sur GitHub : https://github.com/assemblee-virtuelle/semapps_coographie
 
-[1]: https://github.com/assemblee-virtuelle/semapps_coographie
+Une configuration _Coographie_ référence des briques technologiques du projet [SemApps] mais aussi un ensemble de briques d'interface qui permettent d'afficher une cartographie basée sur [SemApps] (_projet en cours de définition - nom à venir).
+
+[SemApps]: https://github.com/assemblee-virtuelle/semapps
+
+-------
+**_`Le contenu de cette fiche sera prochainement déplacé dans https://github.com/assemblee-virtuelle/semapps_coographie/wiki`_**
