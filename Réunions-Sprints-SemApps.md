@@ -1,3 +1,5 @@
+
+
 # 9 septembre 2020
 Les présents : 
 * Pierre
