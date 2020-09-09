@@ -41,12 +41,13 @@ Guillaume & Gab prennent rdv
 * Problème de Niko pour travailler en équipe 
 * Solutions 
     * Déconnecter les problématiques de Niko de celles de Sébastien  
-    * Seb référent et binome de Niko ?
+    * Seb référent et binome de Niko sur ACL ?
     * Niko : Contributeur libre 
-    * Repositionnement de Simon sur des fonctions plus meta ? 
-    * Pierre informe Simon que les ACL vont être gérés par Niko, Simon, Thomas .. 
+    * Les ACL vont pouvoir être gérés par Niko, Simon, Thomas .. 
 
 ### Sprint planning
+[Sur Github !](https://github.com/assemblee-virtuelle/semapps/projects/3)
+
 * Newsletter SemApps
 * Fil d'actus AP sur SemApps
 * Evenements, documents, types de PAIRs ?
