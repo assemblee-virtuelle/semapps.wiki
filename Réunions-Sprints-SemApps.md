@@ -12,6 +12,15 @@ Les présents :
 ### Revue de Sprint 
 [Sur Github !](https://github.com/assemblee-virtuelle/semapps/projects/3)
 
+Belles avancées sur le code via Seb ! Plusieurs chantiers sont allés très vite, c'est à dire plus vite que prévu, ce qui est une très bonne nouvelle => Ca témoigne de la qualité de l'architecture, des briques sur lesquelles on se base, et des développeurs qui travaillent ;) 
+
+Parmi les chantiers des 7 derniers jours : 
+* Création d'un micro service pour faire des inférences, dont l'inférence consistant à générer des liens inverses
+* Création d'un cache pour (notamment) augmenter les performances de SemApps
+* Création d'un système de backup via Moleculer. 
+
+
+
 ### Tensions
 **Partage de l'information business : Citrouille Guillaume**
 * Problèmes 
