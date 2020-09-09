@@ -48,13 +48,13 @@ Guillaume & Gab prennent rdv
 * C'est cool, mais on a pas crû du coup !**
 * Pas de solution particulière évoquée 
 
-**Niko :  S'est engagé à faire les ACL pour fin octobre ...**
-* Problème de Niko pour travailler en équipe 
+**Les ACL ...**
+* Problème : Il faut que ca avance ...  
 * Solutions 
-    * Déconnecter les problématiques de Niko de celles de Sébastien  
-    * Seb référent et binome de Niko sur ACL ?
-    * Niko : Contributeur libre 
-    * Les ACL vont pouvoir être gérés par Niko, Seb, Thomas .. 
+    * Niko s'est engagé à les faire pour fin octobre ! 
+    * Veiller à ce que Niko se sente confortable : En mode contribution libre - Il semble par ailleurs bien s'entendre avec Seb, ils pourraient travailler en binome.. 
+    * Les ACL pourraient être gérés par Niko, Seb, Thomas ..
+    * Pierre pourra en parler à Simon au retour de ses vacances
 
 ### Sprint planning
 [Sur Github !](https://github.com/assemblee-virtuelle/semapps/projects/3)
