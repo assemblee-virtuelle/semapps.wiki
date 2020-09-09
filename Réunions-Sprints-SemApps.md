@@ -43,7 +43,7 @@ Guillaume & Gab prennent rdv
     * Déconnecter les problématiques de Niko de celles de Sébastien  
     * Seb référent et binome de Niko sur ACL ?
     * Niko : Contributeur libre 
-    * Les ACL vont pouvoir être gérés par Niko, Simon, Thomas .. 
+    * Les ACL vont pouvoir être gérés par Niko, Seb, Thomas .. 
 
 ### Sprint planning
 [Sur Github !](https://github.com/assemblee-virtuelle/semapps/projects/3)
