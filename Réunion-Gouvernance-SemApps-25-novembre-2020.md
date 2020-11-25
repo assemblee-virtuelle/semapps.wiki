@@ -1,5 +1,7 @@
 # Réunion gouvernance SemApps 25 nov 2020
 
+_Liste des comptes-rendus des [[Réunions gouvernance SemApps]]_
+
 ## Relevé de décisions
  
  - Guillaume a convenu d'appeler Gabriel le 26/11 et en profitera pour prendre des nouvelles
