@@ -4,3 +4,5 @@ Welcome to the semapps wiki!
  - [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
  - [[Réunions gouvernance SemApps]]
 
+**[PAD temporaire](https://pad.lescommuns.org/Igv66kBATH21wlleHFqA5A#)** pour saisir les notes pendant les réunions avant archivage sur ce wiki.
+
