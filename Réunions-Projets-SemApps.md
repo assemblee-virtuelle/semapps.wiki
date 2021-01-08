@@ -1,0 +1,22 @@
+_Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[proposition de restructuration des rituels SemApps]]_
+
+# Réunions Projets SemApps
+
+## Vision / idéation / rêve
+
+ - 
+## Planification
+
+ - 
+
+## Tensions (ce qui semble urgent, à prioriser, etc)
+
+ - 
+
+## Rétrospective / gouvernance (revenir sur les process)
+
+_Page dédié pour les comptes-rendus gouvernance:_ [[Réunions gouvernance SemApps]]
+
+## Démos / célébration / apéro
+
+ - 
