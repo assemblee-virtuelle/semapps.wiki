@@ -7,7 +7,7 @@ La [réunion du 16 décembre](https://pad.lescommuns.org/aJj143WETa6irjm5J_8QKQ#
 
 ## Organisation de nos réunions à partir de 2021
 
-  - Séparer kanban technique et rôles
+  - Séparer kanban technique et rôles (par Sébastien)
   - 1 réunion du vendredi sur 2 est un sprint review/planning, l'autre reste sur l'approfondissement des sujets techniques
   - Réunions du mercredi tournent selon rêve du dragon (à décider au fur et à mesure)
     - Vision / idéation / rêve
