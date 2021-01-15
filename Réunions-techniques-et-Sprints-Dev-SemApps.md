@@ -2,6 +2,9 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 # Réunions Dev SemApps
 
-## Réunions sprints Dev
+## Réunions Sprints Dev
+
+- [Réunion Sprints Dev SemApps 29 janvier 2021]
+- [Réunion Sprints Dev SemApps 15 janvier 2021]
 
 ## Réunions techniques
