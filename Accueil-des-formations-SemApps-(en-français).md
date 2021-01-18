@@ -40,8 +40,6 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 
 https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 
-### Node JS
-
 ### React
 
 https://fr.reactjs.org/tutorial/tutorial.html
@@ -50,9 +48,12 @@ https://fr.reactjs.org/tutorial/tutorial.html
 
 https://marmelab.com/react-admin/Tutorial.html
 
+### Jena - Fuseki
+
+### Node JS
+
 ### Moleculer
 
 https://moleculer.services/docs/0.14/usage.html
 
-### Jena - Fuseki
 
