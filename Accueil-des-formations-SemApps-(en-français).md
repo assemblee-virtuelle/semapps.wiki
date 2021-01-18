@@ -39,6 +39,7 @@ Pour comprendre grossièrement le web sémantique, vous avez :
 ## Savoir installer et utiliser SemApps
 
 Pour cela, voir la documentation sur : https://semapps.org/docs/guides/ldp-server
+Et en français : [Comment lancer Archipel en local avec le template Moleculer](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 
 ## Installer son environnement de dev
 
