@@ -38,11 +38,17 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 
 ### JS / Node JS
 
-### REACT
+### React
 
-### REACT ADMIN
+https://fr.reactjs.org/tutorial/tutorial.html
+
+### React-Admin
+
+https://marmelab.com/react-admin/Tutorial.html
 
 ### Moleculer
+
+https://moleculer.services/docs/0.14/usage.html
 
 ### Jena - Fuseki
 
