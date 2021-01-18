@@ -74,3 +74,6 @@ https://moleculer.services/docs/0.14/usage.html
 Outil dans la console pratique pour visualiser ce qu'il se passe dans Moleculer
 https://moleculer.services/docs/0.14/moleculer-repl.html
 
+### Activity Pub
+
+https://fr.wikipedia.org/wiki/ActivityPub
