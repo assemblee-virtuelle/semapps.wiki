@@ -25,9 +25,7 @@ Pour la prise de note, c'est ici :
 # Formation sur les briques SemApps
 
 ## Architecture globale de SemApps
-* Voici une présentation effectuée au SemWebPro en 2020 : 
-
-https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit
+* Voici une [présentation effectuée au SemWebPro en 2020](https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit)
 
 ## Le Web Sémantique / LDP / SPARQL
 
