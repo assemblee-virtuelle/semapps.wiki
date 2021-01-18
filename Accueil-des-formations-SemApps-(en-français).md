@@ -58,6 +58,12 @@ https://fr.reactjs.org/tutorial/tutorial.html
 
 https://marmelab.com/react-admin/Tutorial.html
 
+Ici, un tutoriel pour comprendre comment personnaliser un thème
+https://marmelab.com/blog/2020/09/11/react-admin-tutorials-build-your-own-theme.html
+React admin se base sur material-UI, pour créer des composants...
+https://material-ui.com/customization/theming/
+https://react-styleguidist.js.org/ 
+
 ### Jena - Fuseki
 
 ### Node JS
