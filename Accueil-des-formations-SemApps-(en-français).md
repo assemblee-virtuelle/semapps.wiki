@@ -1,7 +1,7 @@
 # Présentation
 
 Bienvenu dans les formations SemApps.
-L'objectif est de lister ci-dessous un ensemble de lien permettant à un.e nouveau.elle dev de monter en compétence sur toutes les briques techniques de SemApps.
+L'objectif est de lister ci-dessous un contenu (ou des liens) permettant à un.e nouveau.elle dev de monter en compétence sur toutes les briques techniques de SemApps.
 
 # Avant de commencer
 
