@@ -77,3 +77,4 @@ https://moleculer.services/docs/0.14/moleculer-repl.html
 ### Activity Pub
 
 https://fr.wikipedia.org/wiki/ActivityPub
+Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
