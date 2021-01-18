@@ -8,7 +8,7 @@ Welcome to the semapps wiki!
  - [[Réunions gouvernance SemApps]]
 
 # Les formations
- - [[Accueil des formations SemApps]]
+ - [[Accueil des formations SemApps (en français)]]
 
 **[PAD temporaire](https://pad.lescommuns.org/Igv66kBATH21wlleHFqA5A#)** pour saisir les notes pendant les réunions avant archivage sur ce wiki.
 
