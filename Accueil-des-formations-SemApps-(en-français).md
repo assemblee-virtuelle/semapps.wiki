@@ -15,16 +15,27 @@ Nous conseillons aux nouveaux de s'inspirer de cela (dans l'ordre) :
 6. Essayer de répondre à une issue
 7. Répondre aux questions des autres débutants :)
 
-# Communication des débutants avec l'équipe SemApps
+# Communication avec l'équipe SemApps
 
-Pour faciliter les échanges dès que vous rencontrez un problème, rendez-vous sur le channel : 
+Pour faciliter les échanges entre les débutants qui rencontrent des problèmes et l'équipe dev, rendez-vous sur le channel :
+ 
 https://app.element.io/#/room/#semapps-debutants:matrix.virtual-assembly.org
 
 # Formation sur les briques SemApps
 
 ## Architecture globale de SemApps
+* Voici une présentation effectuée au SemWebPro en 2020 : 
+
+https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit
 
 ## Le Web Sémantique / LDP / SPARQL
+
+Pour comprendre grossièrement le web sémantique, vous avez : 
+* https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique
+* Les tutos de Yannick sur : 
+* [le Web sémantique / la sémantisation des données](https://pad.lescommuns.org/yKn4_-IOQKC7SZPErazTwQ?view#)
+* [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
+
 
 ## Savoir installer et utiliser SemApps
 
