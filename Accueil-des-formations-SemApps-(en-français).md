@@ -15,4 +15,34 @@ Nous conseillons aux nouveaux de s'inspirer de cela (dans l'ordre) :
 6. Essayer de répondre à une issue
 7. Répondre aux questions des autres débutants :)
 
-# 
+# Communication des débutants avec l'équipe SemApps
+
+Pour faciliter les échanges dès que vous rencontrez un problème, rendez-vous sur le channel : 
+https://app.element.io/#/room/#semapps-debutants:matrix.virtual-assembly.org
+
+# Formation sur les briques SemApps
+
+## Architecture globale de SemApps
+
+## Le Web Sémantique / LDP / SPARQL
+
+## Savoir installer et utiliser SemApps
+
+Pour cela, voir la documentation sur : https://semapps.org/docs/guides/ldp-server
+
+## Installer son environnement de dev
+
+En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), Sublimtext, WebStorm...
+
+## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
+
+### JS / Node JS
+
+### REACT
+
+### REACT ADMIN
+
+### Moleculer
+
+### Jena - Fuseki
+
