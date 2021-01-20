@@ -62,30 +62,30 @@ https://www.grafikart.fr/formations/react
 
 ### React-Admin
 
-https://marmelab.com/react-admin/Tutorial.html
+- https://marmelab.com/react-admin/Tutorial.html
 
-Ici, un tutoriel pour comprendre comment personnaliser un thème
+- Ici, un tutoriel pour comprendre comment personnaliser un thème
 https://marmelab.com/blog/2020/09/11/react-admin-tutorials-build-your-own-theme.html
 
-React admin se base sur Material-UI, pour créer des composants...
+- React-Admin se base sur Material-UI, pour créer des composants...
 https://material-ui.com/customization/theming/
 
 ### Jena - Fuseki
 
 ### Node JS
 
-https://oncletom.io/node.js/
+- https://oncletom.io/node.js/
 
 ### Moleculer
 
-https://moleculer.services/docs/0.14/usage.html
-Outil dans la console pratique pour visualiser ce qu'il se passe dans Moleculer
+- https://moleculer.services/docs/0.14/usage.html
+- Outil dans la console pratique pour visualiser ce qu'il se passe dans Moleculer
 https://moleculer.services/docs/0.14/moleculer-repl.html
 
-### Activity Pub
+### ActivityPub
 
-https://fr.wikipedia.org/wiki/ActivityPub
-Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
+- https://fr.wikipedia.org/wiki/ActivityPub
+- Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
 
 ### Flodio
 
