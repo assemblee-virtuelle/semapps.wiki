@@ -29,20 +29,25 @@ Pour la prise de note, c'est ici :
 
 ## Le Web Sémantique / LDP / SPARQL
 
-Pour comprendre grossièrement le web sémantique, vous avez : 
+Pour comprendre le web sémantique, vous avez : 
 * https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique
+* Le MOOC https://www.fun-mooc.fr/courses/course-v1:inria+41002+self-paced/about
 * Les tutos de Yannick sur : 
-*> [le Web sémantique / la sémantisation des données](https://pad.lescommuns.org/yKn4_-IOQKC7SZPErazTwQ?view#)
-*> [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
+  * [le Web sémantique / la sémantisation des données](https://pad.lescommuns.org/yKn4_-IOQKC7SZPErazTwQ?view#)
+  * [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
 
 ## Savoir installer et utiliser SemApps
 
-Pour cela, voir la documentation sur : https://semapps.org/docs/guides/ldp-server
-Et en français : [Comment lancer Archipel en local avec le template Moleculer](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
+Voir les différents guides sur : .
+- [Create your first LDP server](https://semapps.org/docs/guides/ldp-server)
+- [Add a Data Management System](https://semapps.org/docs/guides/dms)
+- [Create an ActivityPub server](https://semapps.org/docs/guides/activitypub)
+Et en français : 
+- [Comment lancer Archipel en local avec le template Moleculer](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 
 ## Installer son environnement de dev
 
-En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), Sublimtext, WebStorm...
+En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), VisualStudio, Sublimtext, WebStorm...
 
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
 
@@ -53,6 +58,7 @@ https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 ### React
 
 https://fr.reactjs.org/tutorial/tutorial.html
+https://www.grafikart.fr/formations/react
 
 ### React-Admin
 
@@ -60,13 +66,15 @@ https://marmelab.com/react-admin/Tutorial.html
 
 Ici, un tutoriel pour comprendre comment personnaliser un thème
 https://marmelab.com/blog/2020/09/11/react-admin-tutorials-build-your-own-theme.html
-React admin se base sur material-UI, pour créer des composants...
+
+React admin se base sur Material-UI, pour créer des composants...
 https://material-ui.com/customization/theming/
-https://react-styleguidist.js.org/ 
 
 ### Jena - Fuseki
 
 ### Node JS
+
+https://oncletom.io/node.js/
 
 ### Moleculer
 
