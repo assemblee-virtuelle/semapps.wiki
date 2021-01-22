@@ -7,7 +7,7 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
  - 
 ## Planification
 
- - 
+ - [[Réunion planing SemApps 22/01/2021]]
 
 ## Tensions (ce qui semble urgent, à prioriser, etc)
 
