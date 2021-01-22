@@ -14,38 +14,29 @@
 
 ### Pérennité économique [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#economic-sustainability)
 
-- avoir des décisions du CA de l'AV sur le reversement des recettes provenant de d'activté de l'exploitation de Semapps et des autres don/sub/apport d'affaire.
-
-- fournir au groupe projet un calendrier de financement acquis
-
-- soliciter le rôle developpment pour qu'il fournisse le chiffrage des chantiers
-
-- avancer sur le processus de corémunération; parler au personnes qui utilisent cestte methodologie la et comprendre comment cela fonctionne
-
-- garder un historique de qui (orgas/projets) à financé quoi et pouvoir le communiquer. mettre en valeur les contributions au communs des orgas/projets. (Jérémy en lien avec Simon)
+- Avoir des décisions du CA de l'AV sur le reversement des recettes provenant de d'activté de l'exploitation de Semapps et des autres don/sub/apport d'affaire.
+- Fournir au groupe projet un calendrier de financement acquis
+- Soliciter le rôle developpment pour qu'il fournisse le chiffrage des chantiers
+- Avancer sur le processus de corémunération; parler au personnes qui utilisent cestte methodologie la et comprendre comment cela fonctionne
+- Garder un historique de qui (orgas/projets) à financé quoi et pouvoir le communiquer. mettre en valeur les contributions au communs des orgas/projets. (Jérémy en lien avec Simon)
 
 piste d'inspiration possible pour choisir les composants à developper : 
 https://framaforms.org/evenement-sur-les-solutions-de-co-financement-dans-lopen-source-1610533563
 
-
 ### Communication [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#communication)
 
-- Envoyer une newsletter en mi/fin-février avec les actualités
-
-https://pad.lescommuns.org/tl0ZtvLjQH61QXYzfYegZA#
-- revoir le site web, notamment la page équipe/gouvernance (sébastien)
-- CRM avec les contacts ? (voir avec Alice ?)
-- Donner du feedback à Ancelin concernant les 10 ans de l'AV
-- 
+- Envoyer une newsletter en mi/fin-février avec les actualités https://pad.lescommuns.org/tl0ZtvLjQH61QXYzfYegZA#
+- Revoir le site web, notamment la page équipe/gouvernance (sébastien)
+- Se coordonner avec Alice pour mettre en place un petit CRM avec les contacts ?
+- Donner du feedback à Ancelin concernant les 10 ans de l'AV (qu'est-ce qu'on a besoin ? quelles sont nos attentes ?)
 
 ### Développement [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#development)
 
 - Finir le chiffrage des chantiers
-- s'assurer que les sprint produit/technique soient productifs et font progresser les chantiers technique et fonctionnnel avec des retros efficaces qui debloque les problemes humains et process. En collaboration avec le rôle facilitation.
-- mettre en place les process qui concernent la formation des débutants; que l'information qui est échangée ne soit pas perdue. (en lien avec rôle infoculteur Jérémy). Peut être déléguer cette action au role DevX.
-- se voir physiquement dans le cadre de l'onboarding des débutants
-- mieux préparer les réunions du vendredi notament pour inviter le rôle produit si cela est pertinent
-
+- S'assurer que les sprint produit/technique soient productifs et font progresser les chantiers technique et fonctionnnel avec des retros efficaces qui debloque les problemes humains et process. En collaboration avec le rôle facilitation.
+- Mettre en place les process qui concernent la formation des débutants; que l'information qui est échangée ne soit pas perdue. (en lien avec rôle infoculteur Jérémy). Peut être déléguer cette action au rôle DevX.
+- Se voir physiquement dans le cadre de l'onboarding des débutants
+- Mieux préparer les réunions du vendredi notament pour inviter le rôle produit si cela est pertinent
 
 ### Produits [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#products)
 
@@ -65,19 +56,14 @@ https://pad.lescommuns.org/tl0ZtvLjQH61QXYzfYegZA#
 
 ### Partenariat technique / interopérabilité [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#technical-partnership)
 
-- Nourrir partenariat avec SiB. [simon] je ne sais pas comment faire.
-- CO3
-- Appel en commun ADEME énergisé par Gabriel
+- Nourrir partenariat avec SiB, notamment en lien avec Alice
 - Identification des logiciels qu'on peut "semappsisé" (ex. YesWiki). Il y en a plein. Remplacer le back par SemApps, pour que les utilisateurs entre dans l'interopérabilité sans même le savoir ;-)
-- avoir un canal (chat) pour ce rôle partenariat et demander à toutes les pesonnes qui font des actions dans le périmetre de ce rôle de le déposer sur ce canale.
-
+- Avoir un canal (chat) pour ce rôle partenariat et demander à toutes les pesonnes qui font des actions dans le périmetre de ce rôle de le déposer sur ce canale.
 
 ### Coordination AV [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#virtual-assembly-coordination)
 
 - Redevabilités de certains rôles sont en lien avec des rôles de l'AV.
 - Relation avec le projet PAIR ?
-- 
-
 
 ### Feedback
 
