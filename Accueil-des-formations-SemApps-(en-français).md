@@ -35,6 +35,7 @@ Pour comprendre le web sémantique, vous avez :
 * Les tutos de Yannick sur : 
   * [le Web sémantique / la sémantisation des données](https://pad.lescommuns.org/yKn4_-IOQKC7SZPErazTwQ?view#)
   * [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
+* [Vulgarisation de la spécification LDP pour Semapps](https://pad.lescommuns.org/9RpnwYZ6QaWoCPKG08iAUg#)
 
 ## Savoir installer et utiliser SemApps
 
