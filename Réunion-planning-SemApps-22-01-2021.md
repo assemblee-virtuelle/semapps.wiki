@@ -62,8 +62,8 @@ https://framaforms.org/evenement-sur-les-solutions-de-co-financement-dans-lopen-
 
 ### Coordination AV [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#virtual-assembly-coordination)
 
-- Redevabilités de certains rôles sont en lien avec des rôles de l'AV. (https://github.com/assemblee-virtuelle/semapps/issues/527)
-- Relation avec le projet PAIR ?
+- Redevabilités de certains rôles sont en lien avec des rôles de l'AV.
+- Clarifier la relation avec le projet PAIR ([#527](https://github.com/assemblee-virtuelle/semapps/issues/527))
 
 ### Feedback
 
