@@ -1,4 +1,4 @@
-# Réunion planning SemApps 22 01 2021
+## Rôles
 
 ### Rôle infoculteur [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#information-gardening---informational-heritage)
 
@@ -65,7 +65,7 @@ https://framaforms.org/evenement-sur-les-solutions-de-co-financement-dans-lopen-
 - Redevabilités de certains rôles sont en lien avec des rôles de l'AV.
 - Clarifier la relation avec le projet PAIR ([#527](https://github.com/assemblee-virtuelle/semapps/issues/527))
 
-### Feedback
+## Feedback
 
 - Prioriser ensemble les rôles au début
 - Questionnement sur les rôles et nos capacités à les porter
