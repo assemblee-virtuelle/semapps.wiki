@@ -2,7 +2,7 @@
 
 ### Rôle infoculteur [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#information-gardening---informational-heritage)
 
-- Passer tout ce qui est sur Roam Research en faisant une valoratisation du contenu
+- Passer tout ce qui est sur Roam Research en faisant une valoratisation du contenu [#546](https://github.com/assemblee-virtuelle/semapps/issues/546)
 - Mise à disposition d'un PAD temporaire à l'entrée du [wiki Github]
 - Les CR seront archivés sur [wiki Github] après réunion par chacun
 - Il est possible de conserver un PAD après réunion tant qu'il a besoin de bouger avant d'être archivé sur [wiki Github] après quelques mois.
@@ -14,11 +14,11 @@
 
 ### Pérennité économique [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#economic-sustainability)
 
-- Avoir des décisions du CA de l'AV sur le reversement des recettes provenant de d'activté de l'exploitation de Semapps et des autres don/sub/apport d'affaire.
-- Fournir au groupe projet un calendrier de financement acquis
-- Soliciter le rôle developpment pour qu'il fournisse le chiffrage des chantiers
-- Avancer sur le processus de corémunération; parler au personnes qui utilisent cestte methodologie la et comprendre comment cela fonctionne
-- Garder un historique de qui (orgas/projets) à financé quoi et pouvoir le communiquer. mettre en valeur les contributions au communs des orgas/projets. (Jérémy en lien avec Simon)
+- Avoir des décisions du CA de l'AV sur le reversement des recettes provenant de d'activté de l'exploitation de Semapps et des autres don/sub/apport d'affaire [#547](https://github.com/assemblee-virtuelle/semapps/issues/547)
+- Fournir au groupe projet un calendrier de financement acquis [#548](https://github.com/assemblee-virtuelle/semapps/issues/548)
+- Soliciter le rôle developpment pour qu'il fournisse le chiffrage des chantiers [#436](https://github.com/assemblee-virtuelle/semapps/issues/436)
+- Avancer sur le processus de corémunération; parler au personnes qui utilisent cette methodologie et comprendre comment cela fonctionne [#549](https://github.com/assemblee-virtuelle/semapps/issues/549)
+- Garder un historique de qui (orgas/projets) à financé quoi et pouvoir le communiquer. mettre en valeur les contributions au communs des orgas/projets. (Jérémy en lien avec Simon) [#550](https://github.com/assemblee-virtuelle/semapps/issues/550)
 
 piste d'inspiration possible pour choisir les composants à developper : 
 https://framaforms.org/evenement-sur-les-solutions-de-co-financement-dans-lopen-source-1610533563
