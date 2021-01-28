@@ -25,14 +25,14 @@ https://framaforms.org/evenement-sur-les-solutions-de-co-financement-dans-lopen-
 
 ### Communication [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#communication)
 
-- Envoyer une newsletter en mi/fin-février avec les actualités https://pad.lescommuns.org/tl0ZtvLjQH61QXYzfYegZA#
-- Revoir le site web, notamment la page équipe/gouvernance (sébastien)
+- Envoyer une newsletter en mi/fin-février avec les actualités [#528](https://github.com/assemblee-virtuelle/semapps/issues/528)
+- Revoir le site web, notamment la page équipe/gouvernance (Sébastien) [#406](https://github.com/assemblee-virtuelle/semapps/issues/406)
 - Se coordonner avec Alice pour mettre en place un petit CRM avec les contacts ?
 - Donner du feedback à Ancelin concernant les 10 ans de l'AV (qu'est-ce qu'on a besoin ? quelles sont nos attentes ?)
 
 ### Développement [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#development)
 
-- Finir le chiffrage des chantiers
+- Finir le chiffrage des chantiers [#436](https://github.com/assemblee-virtuelle/semapps/issues/436)
 - S'assurer que les sprint produit/technique soient productifs et font progresser les chantiers technique et fonctionnnel avec des retros efficaces qui debloque les problemes humains et process. En collaboration avec le rôle facilitation.
 - Mettre en place les process qui concernent la formation des débutants; que l'information qui est échangée ne soit pas perdue. (en lien avec rôle infoculteur Jérémy). Peut être déléguer cette action au rôle DevX.
 - Se voir physiquement dans le cadre de l'onboarding des débutants
@@ -42,30 +42,31 @@ https://framaforms.org/evenement-sur-les-solutions-de-co-financement-dans-lopen-
 
 - Organiser des ateliers d'idéation et de co-construction autour de la stratégie produit, dans sa globalité, incluant naturellement Archipel. 
 - Valoriser les séances d'idéation (et de plannification) du rêve du dragon pour dessiner la stratégie produit
-- Mettre en place une stratégie UX
-- Trouver / associer des UX designer : Pistes actuelles Romain Rouyer, Fabrice Liut
+- Mettre en place une stratégie UX [#543](https://github.com/assemblee-virtuelle/semapps/issues/543)
+  - Trouver / associer des UX designer : Pistes actuelles Romain Rouyer, Fabrice Liut 
 - Veiller à la bonne synchronisation des projets,  à ce que l'on mutualise au max les développements & travaux recherche.
 
 ### Inclusion [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#instances-hosting)
 
 - Passe par de l'humain, faire visio, apéro, etc.
 - Inviter les personnes aux bonnes réunions (idéation, démo, etc.)
-- Assurer un suivi des gens qui sont entrés, faire un fichier des contributeurs potentiels ?
+- Assurer un suivi des gens qui sont entrés, faire un fichier des contributeurs potentiels [#544](https://github.com/assemblee-virtuelle/semapps/issues/544)
 - Quand un nouveau arrive, lui trouver un parrain/marraine afin de suivre collectivement l'accueil des nouveaux.
 - Avoir un SemApps pour les contributeurs afin de rendre visible les compétences des contributeurs (déclaration de compétences)
 
 ### Partenariat technique / interopérabilité [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#technical-partnership)
 
 - Nourrir partenariat avec SiB, notamment en lien avec Alice
-- Identification des logiciels qu'on peut "semappsisé" (ex. YesWiki). Il y en a plein. Remplacer le back par SemApps, pour que les utilisateurs entre dans l'interopérabilité sans même le savoir ;-)
-- Avoir un canal (chat) pour ce rôle partenariat et demander à toutes les pesonnes qui font des actions dans le périmetre de ce rôle de le déposer sur ce canale.
+- Identification des logiciels qu'on peut "semappsisé" (ex. YesWiki). Il y en a plein. Remplacer le back par SemApps, pour que les utilisateurs entre dans l'interopérabilité sans même le savoir [#545](https://github.com/assemblee-virtuelle/semapps/issues/545)
+- Avoir un canal (chat) pour ce rôle partenariat et demander à toutes les pesonnes qui font des actions dans le périmetre de ce rôle de le déposer sur ce canal
+  - Proposition de Sébastien: il va y avoir un rôle Partenariat au niveau de l'AV, avec un salon dédié. A voir si on peut mutualiser.
 
 ### Coordination AV [semapps.org](https://semapps.org/docs/governance/organisation-and-roles#virtual-assembly-coordination)
 
 - Redevabilités de certains rôles sont en lien avec des rôles de l'AV.
-- Clarifier la relation avec le projet PAIR ([#527](https://github.com/assemblee-virtuelle/semapps/issues/527))
+- Clarifier la relation avec le projet PAIR [#527](https://github.com/assemblee-virtuelle/semapps/issues/527)
 
-## Feedback
+## Feedback sur la réunion
 
 - Prioriser ensemble les rôles au début
 - Questionnement sur les rôles et nos capacités à les porter
