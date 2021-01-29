@@ -4,8 +4,8 @@
 
 Voir kanban: https://github.com/assemblee-virtuelle/semapps/projects/3
 
-Mathilde a fait une démo de son exercice React
-Sébastien a fait une démo du futur menu hiérarchique sur Archipel.
+- Mathilde a fait une démo de son exercice React d'affichage d'utilisateurs Archipel
+- Sébastien a fait une démo du futur menu hiérarchique sur Archipel
 
 # Rétrospectives
 
@@ -64,4 +64,5 @@ Pistes à explorer pour la usite
 * Lors du développement d'une nouvelle fonctionnalité, obligation d'ajouter des tests
 
 # Planning
-Voir kanban : https://github.com/assemblee-virtuelle/semapps/projects/3
+* Voir kanban : https://github.com/assemblee-virtuelle/semapps/projects/3
+* Sébastien va demander à Guillaume de trouver une classe à ajouter à ajouter à Archipel, pour que Capucine puisse le faire.
