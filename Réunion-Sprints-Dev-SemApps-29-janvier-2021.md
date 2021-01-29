@@ -52,7 +52,8 @@ Voir kanban: https://github.com/assemblee-virtuelle/semapps/projects/3
 
 Décisions
 * Matérialiser les breaking changes par des numéros de version mineur : 0.X.0
-* Voir comment faire sur Github pour noter les breaking changes directement sur les releases https://github.com/assemblee-virtuelle/semapps/releases (ne faire ça que pour les releases 0.X.0 dans un premier temps ?)
+  * Voir comment faire sur Github pour noter les breaking changes directement sur les releases https://github.com/assemblee-virtuelle/semapps/releases (ne faire ça que pour les releases 0.X.0 dans un premier temps ?)
+  * Attention à regrouper les breaking changes et à attendre un peu avant de les intégrer, afin que le numéro de version n'augmente pas trop vite.
 * Faire quelques nouveaux tests à chaque sprint, se responsabiliser collectivement là-dessus.
 * Prevenir sur le salon SemApps-Dev quand un commence ou continue une tâche, afin que tout le monde sache ce qui avance.
 * Imaginer / trouver un rythme pour se retrouver en physique
