@@ -1,5 +1,3 @@
-# Réunion sprint dev 29/01/2021
-
 # Review
 
 Voir kanban: https://github.com/assemblee-virtuelle/semapps/projects/3
