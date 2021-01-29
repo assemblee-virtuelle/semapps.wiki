@@ -78,6 +78,7 @@ https://material-ui.com/customization/theming/
 - https://oncletom.io/node.js/
 
 ### Moleculer
+Framework pour faciliter le développement de microservice qui fonctionne par message (et sur différents serveurs).
 
 - https://moleculer.services/docs/0.14/usage.html
 - Outil dans la console pratique pour visualiser ce qu'il se passe dans Moleculer
