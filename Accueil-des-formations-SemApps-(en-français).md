@@ -73,7 +73,11 @@ Voir tuto ici : https://grafikart.fr/tutoriels/syntaxe-jsx-react-1314#autoplay
 
 ### Webpack
 
-### Boilerplate
+### Boilerplate(s)
+
+On est plus dans notre cas sur le "concept" de boilerplate (littéralement "passe-partout"): https://en.wikipedia.org/wiki/Boilerplate_code <br>
+Que sur l'utilisation du projet de template https://html5boilerplate.com/
+C'est une base de template sur laquelle on peut créer un projet.
 
 ### React-Admin
 
