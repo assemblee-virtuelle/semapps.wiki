@@ -25,7 +25,7 @@ Pour la prise de note, c'est ici :
 # Suivi de la courbe d'apprentissage
 
 Au fur et à mesure de votre formation, merci de renseigner le Semapps de l'Archipel au niveau des compétences : 
-* https://archipel.assemblee-virtuelle.org/#/Skill
+* https://archipel.assemblee-virtuelle.org/#/Skill<br>
 Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitlab.io/cartosemapps/#https://data.virtual-assembly.org/sparql/) en filtrant "Person" et "skill".
 
 # Formation sur les briques SemApps
