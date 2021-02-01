@@ -58,7 +58,7 @@ https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 
 ### React
 
-https://fr.reactjs.org/tutorial/tutorial.html
+https://fr.reactjs.org/tutorial/tutorial.html<br>
 https://www.grafikart.fr/formations/react
 
 ### React-Admin
