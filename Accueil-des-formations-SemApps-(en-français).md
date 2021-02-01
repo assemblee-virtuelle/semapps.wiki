@@ -67,9 +67,10 @@ https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 https://fr.reactjs.org/tutorial/tutorial.html<br>
 https://www.grafikart.fr/formations/react
 
-### React JSX + Babel
-
+### JSX + Babel
+Syntaxe javascript plus lisible mais qui doit être traduit par un logiciel en JS (ici Babel).
 Voir tuto ici : https://grafikart.fr/tutoriels/syntaxe-jsx-react-1314#autoplay
+https://babeljs.io/
 
 ### Webpack
 
