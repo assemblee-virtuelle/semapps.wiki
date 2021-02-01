@@ -22,6 +22,12 @@ Pour faciliter les échanges entre les débutants qui rencontrent des problèmes
 Pour la prise de note, c'est ici : 
 [Notes des réunions pour débutants Semapps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g#)
 
+# Suivi de la courbe d'apprentissage
+
+Au fur et à mesure de votre formation, merci de renseigner le Semapps de l'Archipel au niveau des compétences : 
+* https://archipel.assemblee-virtuelle.org/#/Skill
+Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitlab.io/cartosemapps/#https://data.virtual-assembly.org/sparql/) en filtrant "Person" et "skill".
+
 # Formation sur les briques SemApps
 
 ## Architecture globale de SemApps
