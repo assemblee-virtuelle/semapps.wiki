@@ -58,14 +58,22 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
 
-### JS
+### Javascript
 
 https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 
-### React
+### Reactjs
 
 https://fr.reactjs.org/tutorial/tutorial.html<br>
 https://www.grafikart.fr/formations/react
+
+### React JSX + Babel
+
+Voir tuto ici : https://grafikart.fr/tutoriels/syntaxe-jsx-react-1314#autoplay
+
+### Webpack
+
+### Boilerplate
 
 ### React-Admin
 
