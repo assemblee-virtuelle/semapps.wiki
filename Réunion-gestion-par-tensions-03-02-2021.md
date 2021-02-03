@@ -1,8 +1,4 @@
-## Réunion Gestion par Tensions 03/02/2021
-
 *Présents: Simon, Pierre, Sébastien*
-
-*Tensions notées par urgence/importance (de 1 à 10)*
 
 ### Sébastien
 - Niko disponible, OK pour faire le dev WebACL, besoin d'argent pour faire le chantier
