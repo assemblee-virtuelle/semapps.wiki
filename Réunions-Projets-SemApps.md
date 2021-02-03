@@ -11,7 +11,7 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 ## Tensions (ce qui semble urgent, à prioriser, etc)
 
- - 
+ - [[Réunion gestion par tensions 03/02/2021]]
 
 ## Rétrospective / gouvernance (revenir sur les process)
 
