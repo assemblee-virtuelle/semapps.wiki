@@ -43,6 +43,7 @@ Pour comprendre le web sémantique, vous avez :
   * [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
 * [Vulgarisation de la spécification LDP pour Semapps](https://pad.lescommuns.org/9RpnwYZ6QaWoCPKG08iAUg#)
 * [Tutoriel SPARQL](https://jena.apache.org/tutorials/sparql.html)
+* [Cours sur le format OWN](https://www6.inrae.fr/mia-paris/content/download/4478/42224/version/1/file/cours+OWL.pdf)
 
 ## Savoir installer et utiliser SemApps
 
