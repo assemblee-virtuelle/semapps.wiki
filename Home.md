@@ -1,3 +1,6 @@
+# Sujets techniques
+ - [Travail sur les WebACL](https://hackmd.io/LD_u-qoNQhm2p-UMEflTjg)
+
 # Les réunions
 
  - [[Réunions Projets SemApps]] (à partir de 2021)
@@ -10,9 +13,6 @@
 # Les formations
  - [[Accueil des formations SemApps (en français)]]
  - [Notes relatives aux séances de formation SemApps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view)
-
-# Sujets techniques
- - [Travail sur les WebACL](https://hackmd.io/LD_u-qoNQhm2p-UMEflTjg)
 
 
 
