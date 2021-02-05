@@ -3,4 +3,4 @@
  - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
  - [[Réunions gouvernance SemApps]]
  - [[Accueil des formations SemApps (en français)]]
- - [[Sujets techniques]]
+ - [[Home#sujets-techniques]]
