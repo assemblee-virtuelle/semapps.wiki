@@ -1,5 +1,3 @@
-Welcome to the semapps wiki!
-
 # Les réunions
 
  - [[Réunions Projets SemApps]] (à partir de 2021)
