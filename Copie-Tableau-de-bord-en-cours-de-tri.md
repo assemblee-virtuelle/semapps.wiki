@@ -1,0 +1,53 @@
+- **Outils de travail**
+    - [[Annuaire de nos outils]]
+    - [Accéder au Github du projet](https://github.com/assemblee-virtuelle/semapps)
+    - [Nous rejoindre sur Matrix](https://riot.im/app/#/room/#semapps:matrix.virtual-assembly.org) (espaces de partage Riot)
+        - Consulter le [[Tutoriel Matrix / Riot de l'AV]]
+- **Documentation**
+    - [[Documentation SemApps]] 
+        - [[Présentation de SemApps]]
+        - []Documentation technique de SemApps (Docusaurus)](https://semapps.org/)
+        - [[SemApps - Comptes rendus]]
+            - Comptes rendus sur Codimd avant avril 2020 : https://pad.lescommuns.org/I1mRYM88Rcq33F17p1Zriw#
+            - [Compte rendu du 16 juillet 2020](https://roamresearch.com/#/app/virtual-assembly/page/qZfOltWpU)
+            - Compte rendu du 29 juillet 2020 : voir le board kanban : https://github.com/assemblee-virtuelle/semapps/projects/3  
+                - Les cartes en done sont archives, les cartes qu'on souhaite
+traitée en todo et on y insère des commentaires au besoin. Nous
+n'avons pas fait de retrospective donc pas d'action méta.
+            - [Compte rendu de la réunion Sprint du 9 septembre 2020](https://github.com/assemblee-virtuelle/semapps/wiki/Réunions-Sprints-SemApps)
+            - Réunions [[Gouvernance SemApps ]] [CR Github](https://github.com/assemblee-virtuelle/semapps/wiki/R%C3%A9unions-gouvernance-SemApps)
+                - Réunion [[Gouvernance SemApps ]] [30 septembre 2020](https://github.com/assemblee-virtuelle/semapps/wiki/R%C3%A9union-Gouvernance-SemApps-30-septembre-2020)
+    - [[Tutoriel documentation SemApps]]
+    - [Installer SemApps](https://doc.semapps.org/docs/tech/get-started) (Version mise à jour le 9/5/20)
+- [[Gouvernance SemApps ]]
+    - Rôles définis
+        - ^^1. Rôle Inclusion / Accueil / Embarquement :^^ **Gabriel**
+        - ^^2. Rôle Partenaires techniques / Interopérabilité :^^ **Simon** en référent interne principal avec, en binôme, **Thomas Francart** et, en soutien, ** Sébastien**
+        - ^^3. Rôle Communication :^^ **Pierre**
+        - ^^4. Rôle DevX :^^ **Sébastien**
+        - ^^5. Rôle Qualité de code :^^ **Sébastien**
+        - ^^6. Rôle Déploiements :^^ **Pierre** avec **Simon** en soutien
+        - ^^7. Rôle Produits :^^ **Pierre**
+        - ^^8. Rôle Facilitation :^^ **Pierre**
+        - ^^9. Rôle Pérénité écononomique :^^ **Gabriel** avec **Simon** en soutien
+            - [Tableau de bord du rôle](https://drive.google.com/file/d/1ux-k6yVkA0KY0MpAImyXQHpXBk7agwo-/view?usp=sharing)
+            - [Documentation du rôle](https://drive.google.com/drive/u/2/folders/1xMPDdYFHcYUpaCgF5ZkGfeJ_IH-Piad5)
+            - En attente des retours de l’équipe concernant les besoins, urgence et attentes 
+        - ^^10. Rôle Régulation :^^ **Binôme Pierre-Gabriel**
+        - ^^11. Rôle Infoculteur :^^ **Guillaume**
+        - ^^12. Rôle Développement :^^ **Simon**
+        - ^^13. Rôle Coordination AV :^^ **Gabriel**
+    - [Documentation de la définition des rôles](https://hackmd.io/SfSueIZlQmeD_ijfSyGtUw?both)
+    - [[Stratégies SemApps]]
+- **Actualités**
+    - Réunion Gouvernance le mercredi 30 septembre à 16h00
+        - Terminer le process sur les rôles : https://github.com/assemblee-virtuelle/semapps/issues/322
+    - AG AV du 19 septembre : 3 membres l'équipe ont élus au CA (GR, SR et GH)
+    - Réunion "Priorité de développement - SemApps" en cours de programmation
+        - https://framadate.org/Sywcyjbi4EbLkzUU
+        - On tend vers le 30 à 14h (juste avant la réunion Gouvernance !!!) en attendant les retours de GR et de SL
+    - ^^[Compte rendu](https://pad.lescommuns.org/hTV4CcdVTgG9BL7Ay0di8w#)^^ de la réunion **Pérennité économique** du lundi [[September 14th, 2020]] : https://pad.lescommuns.org/hTV4CcdVTgG9BL7Ay0di8w#
+    - [[Réunions et Sprints SemApps]]
+        - Prochaine réunion Sprint le mercredi   [[October 7th, 2020]] à 14h30
+        - ^^[Dernier compte rendu du 23 septembre 2020 : ???]^^
+    - Réunion Startin'Apps [[September 25th, 2020]]
