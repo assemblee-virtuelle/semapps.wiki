@@ -4,6 +4,8 @@
 
 _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet SemApps_
 
+### **En cours de mise à jour**
+
 ## Structure
 
  - Association [Assemblée virtuelle](http://virtual-assembly.org)
