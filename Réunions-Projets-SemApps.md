@@ -4,7 +4,8 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 ## Vision / idéation / rêve
 
- - 
+ - [[Réunion brainstorming interface AV 17/02/2021]]
+
 ## Planification
 
  - [[Réunion planning SemApps 22/01/2021]]
