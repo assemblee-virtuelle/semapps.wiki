@@ -2,8 +2,6 @@
 
 **Auteurs** : Jérémy, Yannick au 17 février 2021
 
-Contenu à intérgrer dans l'avenir sur cette page : https://roamresearch.com/#/app/virtual-assembly/page/Uz-O4iO5V
-
 _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet SemApps_
 
 ### **En cours de mise à jour**
