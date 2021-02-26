@@ -56,6 +56,7 @@ Et en français :
 
 ## Installer son environnement de dev
 
+Nous conseillons vivement d'**installer un Linux** pour ne pas perdre son temps avec des "windowseries".
 En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), VisualStudio, Sublimtext, WebStorm...
 
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
