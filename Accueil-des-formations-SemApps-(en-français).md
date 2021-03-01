@@ -75,6 +75,12 @@ Syntaxe javascript plus lisible mais qui doit être traduit par un logiciel en J
 Voir tuto ici : https://grafikart.fr/tutoriels/syntaxe-jsx-react-1314#autoplay
 https://babeljs.io/
 
+### Material UI
+Framework de design sur lequel s'appuie React Admin. <br>
+Implémentation pour React admin de material design.
+
+https://material-ui.com/getting-started/supported-components/
+
 ### Webpack
 
 ### Boilerplate(s)
