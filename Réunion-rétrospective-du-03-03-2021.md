@@ -35,7 +35,7 @@ _Et petit passage de Valentine en fin de réunion pour un petit coucou_
  - Communication externe : référent Pierre
      - newsletter de début 2021 en cours d'écriture
  - Dev X : référent Sébastien
-     - 
+     - _pas trop de contenu pour la rétrospective_
  - Qualité de code: référent Sébastien
      - remise en place de test
      - plus suivi des PR
