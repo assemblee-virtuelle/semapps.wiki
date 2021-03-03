@@ -28,7 +28,7 @@ _Et petit passage de Valentine en fin de réunion pour un petit coucou_
    - Dynamique satisfaisante, video, (FOSDEM)
    - une arrivée sur le GitHub qui a invité une de plus
    - travail de fond avec Julien Valmi
-   - **Besoin d'aide de Guillaume ** pour la mise en forme du tableau du suivi: https://docs.google.com/spreadsheets/d/1sr9QOyLhzlvz_ERbfkBANXawcKbKf0DlzBfcIOi6I5o/edit?usp=sharing
+   - **Besoin d'aide de Guillaume** pour la mise en forme du tableau du suivi: https://docs.google.com/spreadsheets/d/1sr9QOyLhzlvz_ERbfkBANXawcKbKf0DlzBfcIOi6I5o/edit?usp=sharing
  - Partenaire technique - interopérabilité : référent Simon
    - il y a eu des échanges avec
    - réunion Solid France sur la période
