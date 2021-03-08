@@ -8,13 +8,15 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 ## Prochaine réunion
 
-**La prochaine réunion se tiendra le 17 mars et concernera la phase Rêve.**
+**La prochaine réunion se tiendra le 17 mars 2021 et concernera la phase Rêve.**
 
 Pour cette réunion, nous utiliserons la méthode "Cercle des rêves" issue du Rêve du Dragon qui a pour but de se projeter dans le futur. Nous répondrons ensemble à la question: 
 
 - A quoi devrait ressembler le projet SemApps dans 1 année pour que je puisse me dire: "je suis vraiment heureux-se d'avoir travaillé sur ce projet" ?
 
 On terminera avec un petit temps sympathique dont je ne révélerai pas tout de suite les détails ;-)
+
+Toute personne qui participe de près ou de loin au projet SemApps est bienvenue !
 
 ## Réunions passées
 
