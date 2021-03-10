@@ -10,7 +10,7 @@
 
 # Les formations
  - **[Je découvre SemApps, par où commencer ? ...](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-SemApps-par-ou-commencer)**
- - [[Formations SemApps (en français)]]
+ - [[Formation SemApps (en français)]]
  - [Notes relatives aux séances de formation SemApps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view)
 
 # Sujets techniques
