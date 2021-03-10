@@ -56,14 +56,19 @@ Et en français :
 
 ## Installer son environnement de dev
 
-Nous conseillons vivement d'**installer un Linux** pour ne pas perdre son temps avec des "windowseries".<br>
+Nous conseillons vivement d'**installer un Linux** pour ne pas perdre son temps avec des "windowseries" et surtout, pour partager le même environnement que les autres développeurs.<br>
 En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), VisualStudio, Sublimtext, WebStorm...
 
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
 
 ### Javascript
 
-https://www.grafikart.fr/tutoriels/ecmascript-2015-757
+Liste des "bonnes pratiques à connaitre" : 
+* La [destructuration](https://www.digitalocean.com/community/tutorials/understanding-destructuring-rest-parameters-and-spread-syntax-in-javascript-fr)
+* async/await...
+* Les [fonctions "arrow"](https://www.w3schools.com/js/js_es6.asp#mark_arrow)
+* En gros, il faut connaitre à minima la norme [ecmascript-2015/ES6](https://www.w3schools.com/js/js_es6.asp)
+* Voir tuto de Grafikart : https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 
 ### Reactjs
 
