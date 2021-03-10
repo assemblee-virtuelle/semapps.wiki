@@ -2,5 +2,5 @@
  - [[Réunions Projets SemApps]] (à partir de 2021)
  - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
  - [[Réunions gouvernance SemApps]]
- - [[Accueil des formations SemApps (en français)]]
+ - [[Formation SemApps (en français)]]
  - [[Home#sujets-techniques]]
