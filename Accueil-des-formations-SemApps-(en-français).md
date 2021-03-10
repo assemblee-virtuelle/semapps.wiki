@@ -65,7 +65,7 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 
 Liste des "bonnes pratiques à connaitre" : 
 * La [destructuration](https://www.digitalocean.com/community/tutorials/understanding-destructuring-rest-parameters-and-spread-syntax-in-javascript-fr)
-* async/await...
+* [promise/async/await](https://grafikart.fr/tutoriels/promise-async-await-875#autoplay)
 * Les [fonctions "arrow"](https://www.w3schools.com/js/js_es6.asp#mark_arrow)
 * En gros, il faut connaitre à minima la norme [ecmascript-2015/ES6](https://www.w3schools.com/js/js_es6.asp)
 * Voir tuto de Grafikart : https://www.grafikart.fr/tutoriels/ecmascript-2015-757
