@@ -33,7 +33,7 @@ Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitla
 ## Architecture globale de SemApps
 * Voici une [présentation effectuée au SemWebPro en 2020](https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit)
 
-## Le Web Sémantique / LDP / SPARQL
+## Le Web Sémantique / LDP / SPARQL / JSON-LD
 
 Pour comprendre le web sémantique, vous avez : 
 * https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique
@@ -41,9 +41,10 @@ Pour comprendre le web sémantique, vous avez :
 * Les tutos de Yannick sur : 
   * [le Web sémantique / la sémantisation des données](https://pad.lescommuns.org/yKn4_-IOQKC7SZPErazTwQ?view#)
   * [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
-* [Vulgarisation de la spécification LDP pour Semapps](https://pad.lescommuns.org/9RpnwYZ6QaWoCPKG08iAUg#)
+  * [Vulgarisation de la spécification LDP pour Semapps](https://pad.lescommuns.org/9RpnwYZ6QaWoCPKG08iAUg#)
 * [Tutoriel SPARQL](https://jena.apache.org/tutorials/sparql.html)
-* [Cours sur le format OWN](https://www6.inrae.fr/mia-paris/content/download/4478/42224/version/1/file/cours+OWL.pdf)
+* [Cours sur le format OWL](https://www6.inrae.fr/mia-paris/content/download/4478/42224/version/1/file/cours+OWL.pdf)
+* [Tuto sur le JSON/LD](https://pad.lescommuns.org/y3uedIYwSs-1K8FmZIoTHA#)
 
 ## Savoir installer et utiliser SemApps
 
