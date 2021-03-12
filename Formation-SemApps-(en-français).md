@@ -35,6 +35,7 @@ Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitla
 
 ## Le Web Sémantique / LDP / SPARQL / JSON-LD
 
+* Petite [vidéo sur le Linked-data](https://www.youtube.com/watch?v=4x_xzT5eF5Q)
 Pour comprendre le web sémantique, vous avez : 
 * https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique
 * Le MOOC https://www.fun-mooc.fr/courses/course-v1:inria+41002+self-paced/about
