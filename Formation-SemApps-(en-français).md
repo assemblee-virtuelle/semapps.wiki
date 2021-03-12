@@ -97,6 +97,12 @@ On est plus dans notre cas sur le "concept" de boilerplate (littéralement "pass
 Que sur l'utilisation du projet de template https://html5boilerplate.com/
 C'est une base de template sur laquelle on peut créer un projet.
 
+### Redux
+https://redux.js.org/
+
+Dans Semapps, deux librairies ont été utilisées : une ancienne (avant react admin), un récente (depuis react admin). <br>
+Les deux librairies sont une implémentation de Redux, mais **seulement la deuxième est maintenue**, car nous avons choisi d'utiliser react admin.
+
 ### React-Admin
 
 - https://marmelab.com/react-admin/Tutorial.html
