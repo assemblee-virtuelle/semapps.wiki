@@ -30,7 +30,7 @@ Lors des PR sur la branches Next, ce sont les données de test (dev.) qui sont u
     - les composants react admin de base sont assez puissants et exploitables dans le cas du show des relation réifié en cours
 - Sébastien
   - le projet avance bien par les contribueurs, les nouvelles personnes
-  - la possibilité d'avancer sur SemApps
+  - la possibilité d'être à temps plein sur SemApps
 
 ### Râlage
 
