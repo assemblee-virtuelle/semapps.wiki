@@ -133,8 +133,10 @@ https://moleculer.services/docs/0.14/moleculer-repl.html
 - https://fr.wikipedia.org/wiki/ActivityPub
 - Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
 
+### Vercel
+
 ### Flodio
 
-Flodio est une extention pour représenter les données sous forme de graph en réseau.
-http://flod.io
-[Integration de Flodio dans Semapps](https://pad.lescommuns.org/SrBR_GvSQqK-cav9qM_Ebw?view) (Doc et formation en cours...)
+Flodio est une extention pour représenter les données sous forme de graph en réseau.<br>
+http://flod.io<br>
+[Integration de Flodio dans Semapps](https://pad.lescommuns.org/SrBR_GvSQqK-cav9qM_Ebw?view) (Doc et formation en cours...)<br>
