@@ -70,9 +70,8 @@ Voir [Kanban](https://github.com/assemblee-virtuelle/semapps/projects/3)
 Info. :
 
 Ralentissement de l'implication bénévole de Simon pour SemApps pour aussi se concentrer sur son activité pro. et perso. Il reste disponible pour les questions et terminer les actions qu'il a commencées.
-Idem pour Sébastien.
 
-Ils restent motivés pour s'impliquer lors de prestations financées.
+Il reste motivé pour s'impliquer lors de prestations financées.
 
 ## Points techniques rapides
 
