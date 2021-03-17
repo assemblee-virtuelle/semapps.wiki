@@ -2,7 +2,7 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 # Réunions Projets SemApps
 
-**L'équipe SemApps se réunit un mercredi sur 2 de 14h30 à 16h30**. Nous suivons un cycle propre au rêve du dragon, qui consiste à passer par 4 phrases principales: rêve/idéation, plannification, action, célébration/rétrospective. Chaque réunion correspond à une phase différente, ce qui a pour effet de faire un cycle complet tous les 2 mois.
+**L'équipe SemApps se réunit un mercredi sur 2 de 14h30 à 16h30 (max)**. Nous suivons un cycle propre au rêve du dragon, qui consiste à passer par 4 phrases principales: rêve/idéation, plannification, action, célébration/rétrospective. Chaque réunion correspond à une phase différente, ce qui a pour effet de faire un cycle complet tous les 2 mois.
 
 ![](https://revedudragon.org/wp-content/uploads/2017/07/Sch%C3%A9ma-4-etapes.png)
 
