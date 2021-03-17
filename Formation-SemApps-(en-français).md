@@ -91,6 +91,8 @@ https://material-ui.com/getting-started/supported-components/
 
 ### Webpack
 
+https://grafikart.fr/formations/webpack
+
 ### Boilerplate(s)
 
 On est plus dans notre cas sur le "concept" de boilerplate (littéralement "passe-partout"): https://en.wikipedia.org/wiki/Boilerplate_code <br>
