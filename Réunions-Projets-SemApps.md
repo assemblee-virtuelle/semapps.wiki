@@ -10,7 +10,7 @@ Pour plus d'informations sur le rêve du dragon, [vous pouvez lire ce petit eboo
 
 ## Prochaine réunion
 
-**La prochaine réunion se tiendra le 31 mars 2021 et concernera la phase Planning.**
+La prochaine réunion se tiendra le 31 mars 2021 (14h30-16h30 max) et concernera la phase Planning.
 
 ## Réunions passées
 
