@@ -6,6 +6,8 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 ![](https://revedudragon.org/wp-content/uploads/2017/07/Sch%C3%A9ma-4-etapes.png)
 
+Pour plus d'informations sur le rêve du dragon, [vous pouvez lire ce petit ebook](https://dragondreaming.org/wp-content/uploads/2020/01/DragonDreaming_eBook_french_V02.09.pdf).
+
 ## Prochaine réunion
 
 **La prochaine réunion se tiendra le 31 mars 2021 et concernera la phase Planning.**
