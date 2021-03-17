@@ -66,7 +66,7 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 ### Javascript
 
 Liste des "bonnes pratiques à connaitre" : 
-* Les [prototypes en JS](https://grafikart.fr/tutoriels/prototype-779#autoplay)
+* [Les bases de JS](https://pad.lescommuns.org/_3EDcU_-TlOo9se-BXEnuQ#)
 * La [destructuration](https://www.digitalocean.com/community/tutorials/understanding-destructuring-rest-parameters-and-spread-syntax-in-javascript-fr)
 * [Callback / promises / async / await](https://grafikart.fr/tutoriels/promise-async-await-875#autoplay)
 * Les [fonctions "arrow"](https://www.w3schools.com/js/js_es6.asp#mark_arrow)
