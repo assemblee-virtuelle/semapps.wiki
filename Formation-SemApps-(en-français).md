@@ -90,13 +90,13 @@ Implémentation pour React admin de material design.
 https://material-ui.com/getting-started/supported-components/
 
 ### Webpack
-
+Nous n'utilisons pas directement webpack, mais une "sorte" de builder comme webpack. <br>
 https://grafikart.fr/formations/webpack
 
 ### Boilerplate(s)
 
 On est plus dans notre cas sur le "concept" de boilerplate (littéralement "passe-partout"): https://en.wikipedia.org/wiki/Boilerplate_code <br>
-Que sur l'utilisation du projet de template https://html5boilerplate.com/
+Que sur l'utilisation du projet de template https://html5boilerplate.com/<br>
 C'est une base de template sur laquelle on peut créer un projet.
 
 ### Redux
