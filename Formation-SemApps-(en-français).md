@@ -63,9 +63,10 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
 
-### Javascript
+### Javascript / JSON
 
-Liste des "bonnes pratiques à connaitre" : 
+Liste des "bonnes pratiques à connaitre" :
+* Le JSON, ici un site pour trouver des exemples : https://jsonplaceholder.typicode.com/users
 * [Les bases de JS](https://pad.lescommuns.org/_3EDcU_-TlOo9se-BXEnuQ#)
 * La [destructuration](https://www.digitalocean.com/community/tutorials/understanding-destructuring-rest-parameters-and-spread-syntax-in-javascript-fr)
 * [Callback / promises / async / await](https://grafikart.fr/tutoriels/promise-async-await-875#autoplay)
