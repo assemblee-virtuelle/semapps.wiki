@@ -56,6 +56,10 @@ Voir les différents guides sur : .
 Et en français : 
 - [Comment lancer Archipel en local avec le template Moleculer](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 
+Pour info : 
+- [PAD d'installation du serveur de la FabMob](https://pad.lescommuns.org/KnlQ8rQBSaqKi1YkkTdJAQ?view)
+- [PAD d'installation du serveur Semapps en local pour Flodio](https://pad.lescommuns.org/YT5kSgLRRzSTRBKqlK5vmw#)
+
 ## Installer son environnement de dev
 
 Nous conseillons vivement d'**installer un Linux** pour ne pas perdre son temps avec des "windowseries" et surtout, pour partager le même environnement que les autres développeurs.<br>
