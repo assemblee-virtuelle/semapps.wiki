@@ -59,6 +59,7 @@ Et en français :
 Pour info : 
 - [PAD d'installation du serveur de la FabMob](https://pad.lescommuns.org/KnlQ8rQBSaqKi1YkkTdJAQ?view)
 - [PAD d'installation du serveur Semapps en local pour Flodio](https://pad.lescommuns.org/YT5kSgLRRzSTRBKqlK5vmw#)
+- [Doc complete de Simon qui intègre tout, mais qui est plus complexe à lire](https://website-git-419guidepourinitialiserconfigureretdp-90041e.vercel.app/docs/guides/your_project/main) (à améliorer dans le temps...)
 
 ## Installer son environnement de dev
 
