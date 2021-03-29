@@ -68,6 +68,10 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
 
+### Fonctionnement de Semapps
+
+* [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
+
 ### Javascript / JSON
 
 Liste des "bonnes pratiques à connaitre" :
