@@ -55,6 +55,7 @@ Voir les différents guides sur : .
 - [Create an ActivityPub server](https://semapps.org/docs/guides/activitypub)
 Et en français : 
 - [Comment lancer Archipel en local avec le template Moleculer](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
+- [Comment ajouter une nouvelle classe à Semapps ?](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ?view)
 
 Pour info : 
 - [PAD d'installation du serveur de la FabMob](https://pad.lescommuns.org/KnlQ8rQBSaqKi1YkkTdJAQ?view)
