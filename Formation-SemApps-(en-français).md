@@ -32,6 +32,7 @@ Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitla
 
 ## Architecture globale de SemApps
 * Voici une [présentation effectuée au SemWebPro en 2020](https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit)
+* [Vidéo du meetup Semapps du 20/03/2020](https://www.youtube.com/playlist?list=PLw8CdIbrt0JGevxI0q4iOwXWEgO-oHUwd)
 
 ## Le Web Sémantique / LDP / SPARQL / JSON-LD
 
@@ -70,7 +71,6 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 ## Les exos/tutos (AV ou autres) des briques utilisées par SemApps
 
 ### Fonctionnement de Semapps
-
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 
 ### Javascript / JSON
