@@ -10,18 +10,23 @@ Pour plus d'informations sur le rêve du dragon, [vous pouvez lire ce petit eboo
 
 ## Prochaine réunion
 
-La prochaine réunion se tiendra le 31 mars 2021 (14h30-16h30 max) et concernera la phase Planning.
+La prochaine réunion se tiendra le **14 avril 2021 (14h30-16h30 max)** et concernera la phase **Action**.
+
+A priori cette réunion se fera en **gestion par tension**.
+
+Tout contributeur de SemApps est bienvenu.
 
 ## Réunions passées
 
 ### Rêve / vision / idéation
 
  - [[Réunion brainstorming interface AV 17/02/2021]]
- - **[[Atelier cercle de rêve SemApps 17/03/2021]]**
+ - [[Atelier cercle de rêve SemApps 17/03/2021]]
 
 ### Planification
 
  - [[Réunion planning SemApps 22/01/2021]]
+ - **[[Réunion planning SemApps 31/03/2021]]**
 
 ### Action
 
