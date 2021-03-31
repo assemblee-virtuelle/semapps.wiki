@@ -1,0 +1,92 @@
+## Relevé des décisions
+
+- Pierre fait une réunion club des utilisateurs au mois de mai
+- Sébastien crée un chantier "Ferme à SemApps"
+- Proposer package "SemApps basé sur Archipel" avec logo, couleur, y compris hébergement + maintenance + mise à jour. Autre alternative: accompagnement pour installer soi-même un SemApps et bases pour le customiser (adressé à des développeurs)
+- Sébastien crée un chantier pour connecter événements SemApps avec Mobilizon
+- Ajouter les idées de chantiers sur Archipel (dès que pair:Idea sera implémenté)
+- Proposer une install party pendant les 10 ans de l'AV
+- Proposer des séances de cartographie collaborative pour nourrir instances Archipel ou autres.
+- S'inspirer des https://contribateliers.org de Framasoft, voir créer un partenariat ?
+- Sébastien crée un chantier "forum" inspiré par l'UX de Discourse
+- Sébastien crée un chantier pour finaliser et documenter YesWikiLDP
+- Jérémy cale une réunion spec. template avant fin mai
+
+
+## Discussions à partir des rêves de la séance précédente
+
+- Avoir des **retours d'utilisateurs** qui utilisent une instance de SemApps, l'utilisation de SemApps a contribué à changer la manière de voir les choses. Cela lui a permis de se mettre en synergie avec d'autres utilisateurs.
+    - Lancer club des utilisateurs
+    - Retour UX != retour investissements ?
+    - Dans une année, quand il y aura des instances en prod
+    - **Pierre fait une réunion club des utilisateurs au mois de mai**
+- Il y a **une autre boite/projet** qui a de l'intérêt de SemApps qui a commencé à s'appuyer sur ce logiciel pour proposer des prestations.
+    - Sur l'appel à commun, Guillaume a rédigé une [proposition de réponse](https://docs.google.com/document/d/1EcTATWoPAYYkFlsQzcjCo-cG1__gB9w0bNBaCDlFYQs/edit?usp=sharing) : il y aura un petit budget s'il y a l'appel à communs. Poser une base SemApps (base de données et de connaissance brute et de développer des fonctionnalités, des services métiers en acédant à cette donnée). Créer du lien entre acteurs. Regarder le code et y contribuer.
+    - Contacter Pierre-Yves (Framasoft) pour ces sujets ?
+- On a des instances SemApps **interopérables**. Passerrelle Normandie, Glocal Low Tech, Grands Voisins échangent partagent des données. 
+    - chantier intéropérabilité - on pourrait le financer par CdlT.
+- SemApps facile à **déployer en quelques clics** et accessibles à des personnes pas développeurs. +2
+    - CLarification: déployer SemApps en quelques clics: c'est fait. Non ?
+    - Pour clarifier, une brique, un semapps, un Archipelago. Prêt à tourner. On a des objets comme Wordpress, Joomla
+    - **Faire un chantier Ferme à SemApps**
+    - Pouvoir configurer le frontend et middleware à partir de templates, etc.
+    - **Proposer package "SemApps basé sur Archipel" avec logo, couleur**
+        - y compris hébergement + maintenance + mise à jour
+- On a des **banques de données** autour des enjeux de la transition, les acteurs de la transisition se sont mis ensemble, c'est une instance autonome, indépendantes et peuvent se référer. Une instance qui s'auto-remplit. Avoir tout de suite de manière naturelle une base. Une instance spéciale compétence, incroyable ça permettrait d'avoir une vision qui permettrait d'avoir les personnes qui ont ces compétences et les projets qui en ont besoin. +1
+    - SemApps dédié aux compétences qui grâce à l'interopérabilité inter-plateforme permettrait à chaque projet d'en profiter. De l'intérêt dans les échanges, brainstorming sur un modèle économique. Mettre un projet sur Open Collective ? Les CdlT pourrait être très très intéressés par cette base de connaissance en commun.
+    - Quelle gouvernance ? Un seul dataset, plusieurs dataset ? Animation humaine non négligeable. C'est un projet fédérateur qui peut illustrer l'intérêt d'avoir SemApps. Un projet dans l'AV dédié ? **Prérequis**: interop. Adossé à *Open Collective ?*
+- **Réseaux sociaux locaux** citoyens, systèmes d'informations locaux, permet aux gens d'un même territoire d'avoir un annuaire des personnes, de leurs compétences, de leurs besoins, etc. Et tu pourras quand même suivre les nouvelles de ton pote qui est ailleurs. Ca fonctionne aussi avec Communecter !! (en interop)
+    - Première instance pour le groupe local Colibris + Passerelle Normandie.
+    - Migrer ParLePeuple vers SemApps
+    - Mis en contact avec https://keskonfai.fr - Transiscope des événements basés sur Mobilizon
+    - Se focaliser sur les événements et les connecter avec Mobilizon ?
+    - **Faire chantier pour connecter événements SemApps avec Mobilizon**
+- Il y a des **systèmes d'information territoriaux**, **thématiques** (métiers), des systèmes d'informations **communautaires** et des PODs. Ces différents SI interragissent entre eux. Avoir la possibilité que les données du SI communautaire alimente le SI local (Colibris Lorient) et le SI thématique (alimentation durable)
+    - Tentative de synthèse de ce qui est évoqué plus haut.
+- Choisir d'enregistrer les données sur ton **PODS**. Avoir un choix où on enregistre les données (plutôt 2 ans).
+    - ça me semble chouette, mais loin.
+- Avoir des membres de l'association qui font de la **formation et de l'accompagnement** financé pour installer et configurer des instances SemApps. La demande sera forte ce qui démontre l'utilité du produit SemApps
+    - Faire une install party pendant les 10 ans de l'AV ??
+    - Par rapport à la proposition de template, ça peut être une alternative. Pour 1000 euros, tu as un développeur qui viens et qui te montre comment faire. Accompagnement plutôt que prestation.
+    - Pierre jardine cette idée, via un local de coworking dans sa région.
+    - S'inspirer des https://contribateliers.org de Framasoft, voir créer un partenariat ?
+    - https://framablog.org/2021/02/04/telecom-paris-et-framasoft-vous-invitent-a-contribuer-au-futur-mooc-contributing-to-free-libre-and-open-source-software/ 
+    - Séances de cartographie collaborative pour nourrir instances Archipel. Cartoparty ? Apairo ?
+- Qu'on mette des **chats sémantiques** issus de Hubl stable et refactoré. Hubl dans SemApps.
+    - Réunion planifiée avec JB qui s'occupe de XMPP / Prosody
+    - A priori ça va surtout dépendre de SiB.
+- Organisation chronologique ou alphabétique - préfixé les chats. Si on mettait des chats sur SemApps, alors on pourrait avoir une organisation des **chats Sémantique**. Des chats organisés sémantiquement. Pouvoir lier des chats présents sur SemApps et bénéficier, structurer des salons de chat.
+- Les plateformes SemApps sont interopéables, on pourrait avoir accès à des données, avec le chat associé, **de manière distribué**.
+- Faire un **forum** (comme Archipel) mais chaque page (données plus stables), plus long terme. On pourrait imaginer un forum de l'AV qui reprendrait les données d'Archipel mais sur chaque page il y aurait un salon. (plus faciles qu'un chat et données plus pérennes)
+    - Créer un chantier pour ça
+    - Mettre sur Archipel quand les pair:Idea seront implémentées
+    - S'inspirer de Discourse, de YesWiki ?
+- Point YesWiki
+    - Chantier pour finir YesWikiLDP
+    - Permettre à ce qu'Archipel puisse se connecter à plusieurs sources 
+    - Guillaume et Pierre viennent vendre SemApps à YesWiki
+- Avoir la possibilité de suivre l'actualité de chacun des agents sur SemApps. Si sébastien crée un projet de forum sur SemApps, avoir sur le fil d'actu de Sébastien a créé le projet forum, le **fil d'actu** du projet Forum : un forum a été créé par Sébastien. Les fils d'actu et Activity Pub. De la donnée vivante.
+    - Continuer à enrichir les chantiers
+- **Transiscope** est passé sur la V3, toutes les données sont sémantiques. ça enrichi tout à coup la donnée de Transiscope. Tous les projets autour de la transition convergent.
+    - Lié à gogocarto semantic-ldp.
+- Création de SemApps **ontology-driven**. Il suffit de fournir un fichier OWL et des shapes pour générer une instance SemApps, qui peut ensuite être customisée si besoin.
+    - Double difficulté: 
+        - décrire modèle en sémantique + SHACL
+        - autoconstruire le logiciel à partir de ces 2 schémas
+    - Alice va bosser sur SemApps. Aimerait implémenter SHACL, avec la bénédiction de SIB.
+- Un **template de page d'accueil**, un **template de blog**, article de blog. SemApps puisse adresser un nouveau marché, celui des sites vitrines et des sites web en général.
+    - Lié à la Ferme de SemApps
+    - Jérémy cale une réunion spec. template avant fin mai
+- Template de sites fait en SemApps.
+    - Lié à la Ferme de SemApps.
+- Gogocarto puisse être sémantique. **Gogocarto LDP**.
+    - Il y a une issue sur le sujet, Sebastian est informé de l'idée (cool!).
+- **Startin blox** abandonne Django LDP et passe sur SemApps (bim) et participe à renforcer SemApps.
+- **Startin blox** se mette à déployer des projets commerciaux sur le **back et le front SemApps** et reconfigurent leur stratégie et nous de même en on dissocie le projet de déploiement de solutions logiciels en production fiable et stable.
+- Déployer des solutions **web components** type SiB une fois qu'elles seront matures, càd dans 7 ans ..
+- Intégrer des **modules de l'ontologie PAIR**, parmi lesquels un module d'onboarding, un module de gestion de projet / gouvernance partagée (avec fonctions métiers associées), un module de traçage des contributions dans le but de rémunérer les contributeurs, un module de décision (mieux que Loomio), un module dédié à la vie des idées sous forme de graphe d'idées (proposer des outils aux chercheurs)
+    - Créer un chantier par module ?
+    - Travail sur ontologie + template
+- Que l'AV devienne un **espace de rencontre** pour que les acteurs travaillent sur des **ontologies communes**
+- ADAP (Association pour le déclin de l'automobile à pétrole). Amazon local / le bon coin local (market place à l'échel des territoires)
+    - Formulaire de réservation prêt en Normandie. Mutualiser demandes et offres. Service de mobilité partagée, multi-véhicule, basé sur SemApps.
