@@ -1,0 +1,6 @@
+- Mailer Colibris : https://alertes.colibris-lafabrique.org/
+- Sinon le serveur colibris principal: https://admin.colibris.social (admin / colibris2020)
+- Amélioration de la documentation, du déploiement automatique 
+- Réunion Fab Mob interfabrique 
+- Semantic Markdwon 
+- Déploiement SemApps sur DFC
