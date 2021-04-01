@@ -1,0 +1,2 @@
+- voir le board kanban : https://github.com/assemblee-virtuelle/semapps/projects/3  
+_Les cartes en done sont archives, les cartes qu'on souhaite traitée en todo et on y insère des commentaires au besoin. Nous n'avons pas fait de retrospective donc pas d'action méta._
