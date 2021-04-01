@@ -1,10 +1,8 @@
 # Je découvre SemApps, par où commencer ? ...
 
-**Auteurs** : Jérémy, Yannick au 17 février 2021
+**Auteurs** : Jérémy, Yannick au 17 février 2021 + mise à jour Jérémy au 1 avril 2021
 
 _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet SemApps_
-
-### **En cours de mise à jour**
 
 ## Structure
 
@@ -17,6 +15,7 @@ _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet
  - [SemApps](https://semapps.org/) : 
      - c'est un projet de l'AV avec ses propres réunions, son [équipe](https://semapps.org/docs/governance/team) et ses [propres rôles](https://semapps.org/docs/governance/organisation-and-roles)
      - l'AV sert de pépinière au projet en assurant les démarches administratives (dont le dépôt des dossiers d'appels à subvention)
+     - [[SemApps en quelques mots]]
 
 ## Rituels (réunions/ateliers/rencontres)
 
