@@ -18,4 +18,20 @@ _Source (En). : https://semapps.org/docs/about_
  - Construit sur une architecture micro-service (moleculer.js), SemApps prend la forme d'un écosystème de briques logicielles et fonctionnelles :
    - SPARQL, LDP, SOLID, ActivityPub compliant avec de fortes capacités d'interopérabilité
    - Modulaire et donc déployable à la carte.
-   - Facilement extensible moyennant le respect de quelques contraintes et spécifications. 
+   - Facilement extensible moyennant le respect de quelques contraintes et spécifications.
+
+## Le projet
+
+ - SemApps est un projet logiciel open-source au cœur de la stratégie de l'Assemblée Virtuelle, une association basée en France, rassemblant une cinquantaine de développeurs et d'activistes, qui se donne pour objectif de produire des communs (outils, méthodologies et projets) favorisant la mise en réseau des acteurs de la transition. 
+ - Dans un contexte de fragmentation et de centralisation des dynamiques dans les domaines de la transition et du web, l'objectif de SemApps est de favoriser la mise en réseau des acteurs grâce à la mise en synergie de leurs systèmes d'information.
+
+## L'outil
+
+ - SemApps est un système de gestion de connaissances **collaboratif**, open-source, générique et modulaire :
+    - Basé sur les technologies du web sémantique, il permet la production collaborative de graphes de données liées 
+    - Reposant sur des standards ouverts, il permet le développement de systèmes d'information interopérables. 
+    - Designé sur une architecture modulaire, il permet à chacun de construire des systèmes d'information à la carte.
+- SemApps is a **collaborative**, open-source, generic and modular knowledge management system:
+    - Based on semantic web technologies, it allows the production linked data knowledge graphs. 
+    - Based on open standards, it enables the development of interoperable information systems. 
+    - Designed on a modular architecture, it allows everyone to build information systems on demand.
