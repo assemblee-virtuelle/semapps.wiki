@@ -1,5 +1,7 @@
 # SemApps en quelques mots
 
+_Source (En). : https://semapps.org/docs/about_
+
  - SemApps est un système de gestion de données modulaire, basé sur les technologies et standards du web sémantique. 
  - Il permet la co-production de graphes de données liées et le développement de systèmes d'information interopérables. 
  - Développé par l'Assemblée Virtuelle, son objectif est de favoriser la mise en réseau des acteurs grâce à la mise en synergie de leurs systèmes d'information.
