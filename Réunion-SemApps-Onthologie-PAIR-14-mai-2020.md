@@ -1,0 +1,24 @@
+- Attention : La dichotomie Intention / extention suppose un double typage systématique => Voir avec les développeurs. 
+- Co-construire 3 choses nécessaires 
+	- Ontologie 
+	- Diagramme
+	- Conceptionnary
+- Retravailler sérieusement les parties intentionnelle et extentionnelle, surtout et d'abord la partie intentionnelle
+	- Intentions
+		- Acteur / agents
+		- Ressources
+		- Idées
+		- Activités
+		- Why
+		- What
+		- How
+		- For what
+		- For whom
+	- Extentions 
+		- 
+		- ...
+	- To-dos : 
+		- Thomas bosse sur le diagramme et sur la modélisation owl  intention
+		- Bernard travaille sur le [conceptionnary](https://roamresearch.com/#/app/pair)
+		- Et nous on attend ;-)
+		- Prochaine réunion :  28 mai   
