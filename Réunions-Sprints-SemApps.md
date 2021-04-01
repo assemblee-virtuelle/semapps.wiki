@@ -4,5 +4,6 @@
  - [[Réunion SemApps 16 juillet 2020]]
  - [[Réunion SemApps 26 juin 2020]]
  - [[Réunion SemApps 14 mai 2020]]
+ - [[Réunion SemApps Onthologie PAIR 14 mai 2020]]
 
 _Les réunions sprints SemApps ont été modifiés fin 2020 pour suivre la [[proposition de restructuration des rituels SemApps]]_
