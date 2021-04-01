@@ -1,5 +1,7 @@
 # Tutoriel documentation SemApps
 
+**ATTENTION**: document de référence en Anglais : https://semapps.org/docs/contribute/documentation
+
 ## Introduction 
  - Nous utilisons https://docusaurus.io/ pour la documenter le projet SemApps. Docusaurus permet de générer une documentation à partir de Github : 
      - On bénéficie donc de l'environnement collaboratif github (édition markdown, versionning, commits, pull requests, reviews, pull resquests etc.)
