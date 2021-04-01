@@ -56,6 +56,7 @@ _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet
  - **Kanban des rôles sur Github** : https://github.com/assemblee-virtuelle/semapps/projects/6
  - **Wiki du projet** (comptes-rendus) : https://github.com/assemblee-virtuelle/semapps/wiki
  - **Site officiel** : https://semapps.org (dont documentation Docusaurus)
+ - **Docusaurus** : [[Tutoriel documentation SemApps]]
  - ~~**CodiMd** : Comptes-rendus avant avril 2020 https://pad.lescommuns.org/I1mRYM88Rcq33F17p1Zriw#~~
 
 ### Assemblée virtuelle
