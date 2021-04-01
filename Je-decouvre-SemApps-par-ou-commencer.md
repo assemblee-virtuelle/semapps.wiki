@@ -32,10 +32,22 @@ _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet
 
 ## Les canaux de discussion
 
-_Liste à mettre à jour_
+ - Nous utilisons [Hubl](https://virtual-assembly.hubl.world) pour nos discussions à partir de mars 2021.
+   - Si vous n'avez pas de comptes, veuillez demander une invitation en nous écrivant à https://www.virtual-assembly.org/contact/ ou en demandant à Sébastien Rosset (https://semapps.org/docs/governance/team).
+   - Si vous avez un compte, il suffit de chercher les cercles SemApps et de les rejoindre.
+   - [Tutoriel pour accéder au nouveau chat de l’Assemblée Virtuelle sur Hubl](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#)
+ - Liste des canaux SemApps publics :
+   - [AV SemApps](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/8/@)
+   - [AV SemApps Dev](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/45/@)
+   - [AV SemApps Débutants](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/34/@)
+ - Liste des canaux SemApps privés :
+   - [AV SemApps Team](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/22/@)
+   - [AV SemApps - Pérennité éco](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/47/@)
+ 
+~~_Archive lien vers le [tutoriel Matrix/Riot/element](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#) utilisé pour nos discussions avant mars 2021._~~
 
 ## Nos outils
 
-**Github**:
+**Github du projet**:
  - https://github.com/assemblee-virtuelle/semapps/projects
 
