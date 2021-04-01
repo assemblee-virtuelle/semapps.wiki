@@ -1,5 +1,7 @@
 # Les exos tutos (AV ou autres) des briques utilisées par SemApps
 
+_Retour vers [[Formation SemApps (en français)]]_
+
 ## Fonctionnement de Semapps
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 
@@ -84,3 +86,5 @@ https://moleculer.services/docs/0.14/moleculer-repl.html
 Flodio est une extention pour représenter les données sous forme de graph en réseau.<br>
 http://flod.io<br>
 [Integration de Flodio dans Semapps](https://pad.lescommuns.org/SrBR_GvSQqK-cav9qM_Ebw?view) (Doc et formation en cours...)<br>
+
+_Retour vers [[Formation SemApps (en français)]]_
