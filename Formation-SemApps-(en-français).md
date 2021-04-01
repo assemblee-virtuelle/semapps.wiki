@@ -17,7 +17,7 @@ Nous conseillons aux nouveaux de s'inspirer de cela (dans l'ordre) :
 
 # Outils de communication
 
-Pour faciliter les échanges entre les débutants qui rencontrent des problèmes et l'équipe SemApps, rendez-vous sur le [channel spécifique aux débutants](https://app.element.io/#/room/#semapps-debutants:matrix.virtual-assembly.org)
+Pour faciliter les échanges entre les débutants qui rencontrent des problèmes et l'équipe SemApps, rendez-vous sur le salon spécifique aux débutants sur Hubl [AV SemApps Débutants](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/34/@) ; toutes les informations de connexion sont [ICI](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-SemApps-par-ou-commencer#les-canaux-de-discussion).
 
 Pour la prise de note, c'est ici : 
 [Notes des réunions pour débutants Semapps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g#)
