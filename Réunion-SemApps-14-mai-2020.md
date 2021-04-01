@@ -1,0 +1,51 @@
+- **Ordre du jour du sprint**
+- Tour météo de Gabriel, Simon, Seb, Guillaume 
+- **Sprint Review**
+	- Guillaume : 
+		- Meetup
+		- Ontologie 
+		- Documentation 
+		- AMI Ademe / Oseons
+	- Pierre 
+		- Reprise des issues 
+		- Communication autour de SemApps - Jerusalem, Ecolise notamment 
+	- Sébastien 
+		- Réunion SiB - Afficher une carte, un calendrier, une liste de choses à partir de contaniers LDP
+			- Résolution d'un problème (LDP direct conatiner ?)
+			- Avoir une démo SiB SemApps : liste, tableau, carte 
+		- Extract du package react admin => Connecter une instance de react admin sur semapps 
+		- Mise en place d'un DMS pour Colibris
+	- Simon
+		- Simplification du déploiement de SemApps 
+- **Retrospective**
+	- Négatif
+		- Guillaume : Pas l'énergie sprint du meetup
+		- Simon : Pas eu le temps de prioriser SemApps, pas de nouveaux développeurs  
+		- Gabriel : Pas l'énergie sprint du meetup 
+		- Seb : Sans énergie, pas prêt pour le meetup
+		- Pierre : Low energy ces derniers temps, pas dégagé de temps pour specs
+	- Positif 
+		- Belle énergie autour du projet
+		- Roles à énergiser 
+		- Meilleure capacité à collaborer
+		- Implication de Thomas 
+		- Intégration de Sparnatural
+		- SiB
+		- Communication de Pierre
+		- Dynamique sur l'ontologie 
+		- Co-construction avec Guillaume 
+		- Weekly meeting
+	- **Pistes d'améliorations**
+		- milestones / jalons
+		- continuer de monter en compétence sur github
+		- centre de notification github
+		- réunion binôme
+		- dimension humaine à cajoler
+		- meilleure communication avec l'AV
+		- préciser l'urgence dans la review
+		- faire référence au rôle
+		- oser dire qu'on est pas en capacité de reviewer.
+		- Utiliser roamresearch pour documenter nos réunions et nos travaux sur semapps : ou alors github. 
+		- Faire un feedback individuel à chaque début de sprint.
+		- Rigueur sur les sprints
+- **Sprint Plannning**
