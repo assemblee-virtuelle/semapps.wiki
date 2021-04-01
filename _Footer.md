@@ -1,4 +1,4 @@
- - [[Home]]
+ - [[Home]] / [[Nos outils ...]]
  - [[SemApps en quelques mots]]
  - [[Réunions Projets SemApps]] (à partir de 2021)
  - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
