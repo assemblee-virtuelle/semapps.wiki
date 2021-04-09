@@ -4,12 +4,13 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 ## Réunions Sprints Dev
 
-- [Réunion Sprints Dev SemApps 26 mars 2021](https://pad.lescommuns.org/3tmp-WZdT6ym9gvaniFPFw?view)
+- [Réunion Sprints Dev SemApps 9 avril 2021](https://pad.lescommuns.org/TImFHOOpTGaSCEsUJLwREQ#)
+- [Réunion Sprints Dev SemApps 26 mars 2021](https://pad.lescommuns.org/3tmp-WZdT6ym9gvaniFPFw#)
 - [[Réunion Sprints Dev SemApps 12 mars 2021]]
 - [[Réunion Sprints Dev SemApps 26 février 2021]]
 - [[Réunion Sprints Dev SemApps 12 février 2021]]
 - [[Réunion Sprints Dev SemApps 29 janvier 2021]]
-- [Réunion Sprints Dev SemApps 15 janvier 2021](https://pad.lescommuns.org/ocM-BuLlQiS9fgT5HVrKag?both)
+- [Réunion Sprints Dev SemApps 15 janvier 2021](https://pad.lescommuns.org/ocM-BuLlQiS9fgT5HVrKag#)
 
 ## Réunions de concertation technique
 chiffrage, monté en compétence, documentation, architecture , resolution difficulté technique
