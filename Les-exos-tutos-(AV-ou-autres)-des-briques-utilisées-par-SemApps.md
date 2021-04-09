@@ -43,7 +43,7 @@ On est plus dans notre cas sur le "concept" de boilerplate (littéralement "pass
 Que sur l'utilisation du projet de template https://html5boilerplate.com/<br>
 C'est une base de template sur laquelle on peut créer un projet.
 
-### Redux
+## Redux
 https://redux.js.org/
 
 Dans Semapps, deux librairies ont été utilisées : une ancienne (avant react admin), un récente (depuis react admin). <br>
@@ -80,6 +80,9 @@ https://moleculer.services/docs/0.14/moleculer-repl.html
 - Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
 
 ## Vercel
+
+## Redis (Cache)
+https://redis.io/
 
 ## Flodio
 
