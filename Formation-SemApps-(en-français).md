@@ -63,8 +63,7 @@ Voir les différents guides sur : .
 - [Add a Data Management System](https://semapps.org/docs/guides/dms)
 - [Create an ActivityPub server](https://semapps.org/docs/guides/activitypub) <br>
 
-Et en français : 
-- [Comment lancer et participer au code d'Archipel en local avec le template Moleculer](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
+Dans la suite des exos/tutos, nous expliquerons comment contribuer au code de Semapps.
 
 Autres prises de notes autour de l'installation d'un serveur Semapps : 
 - [PAD d'installation du serveur de la FabMob](https://pad.lescommuns.org/KnlQ8rQBSaqKi1YkkTdJAQ?view)
