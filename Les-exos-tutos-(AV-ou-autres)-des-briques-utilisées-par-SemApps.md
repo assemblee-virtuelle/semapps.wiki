@@ -6,6 +6,7 @@ _Retour vers [[Formation SemApps (en français)]]_
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 
+# Les briques techniques à connaitre
 ## Javascript / JSON
 
 Liste des "bonnes pratiques à connaitre" :
