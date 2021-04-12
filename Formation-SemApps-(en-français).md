@@ -31,7 +31,7 @@ Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitla
 # Pré-requis
 
 **Maitriser GIT** : <br>
-* Formation GIT : [Présentation de GIT pour le projet Semapps](https://pad.lescommuns.org/Igv66kBATH21wlleHFqA5A?view)
+* Formation GIT : [Présentation de GIT pour le projet Semapps](https://pad.lescommuns.org/rFTJQw55R-WTZUGRycb4sA#)
 * Créer son compte sur le Github de l'AV : https://github.com/assemblee-virtuelle/semapps
 * [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
 
