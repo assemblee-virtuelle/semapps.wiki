@@ -86,7 +86,7 @@ https://redis.io/
 
 ## Flodio
 
-Flodio est une extention pour représenter les données sous forme de graph en réseau.<br>
+Flodio est une application qui peut se connecter à Semapps pour représenter ses données sous forme de graph en réseau.<br>
 http://flod.io<br>
 [Integration de Flodio dans Semapps](https://pad.lescommuns.org/SrBR_GvSQqK-cav9qM_Ebw?view) (Doc et formation en cours...)<br>
 
