@@ -39,6 +39,7 @@ https://grafikart.fr/formations/webpack
 
 ## Boilerplate(s)
 
+Nous retrouvons dans le dossier "Boilerplate", tous les projets/instances Semapps.<br>
 On est plus dans notre cas sur le "concept" de boilerplate (littéralement "passe-partout"): https://en.wikipedia.org/wiki/Boilerplate_code <br>
 Que sur l'utilisation du projet de template https://html5boilerplate.com/<br>
 C'est une base de template sur laquelle on peut créer un projet.
