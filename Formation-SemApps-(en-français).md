@@ -30,10 +30,10 @@ Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitla
 
 # Pré-requis
 
-* **Maitriser GIT** : 
-** Formation GIT : 
-** Créer son compte sur le Github de l'AV : 
-** [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
+**Maitriser GIT** : <br>
+* Formation GIT : 
+* Créer son compte sur le Github de l'AV : 
+* [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
 
 # Formation sur les briques SemApps
 
