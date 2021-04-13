@@ -62,6 +62,10 @@ https://marmelab.com/blog/2020/09/11/react-admin-tutorials-build-your-own-theme.
 - React-Admin se base sur Material-UI, pour créer des composants...
 https://material-ui.com/customization/theming/
 
+## Lerna
+Lerna est un outil d'organisation des packages utilisant GIT et NPM.
+https://github.com/lerna/lerna
+
 ## Jena - Fuseki
 
 ## Node JS
