@@ -1,3 +1,5 @@
+_Retour vers [[Formation SemApps (en français)]]_
+
 # Pré-requis
 
 **Maitriser GIT** : <br>
@@ -5,11 +7,7 @@
 * Créer son compte sur le Github de l'AV : https://github.com/assemblee-virtuelle/semapps
 * [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
 
-# Les exos tutos (AV ou autres) des briques utilisées par SemApps
-
-_Retour vers [[Formation SemApps (en français)]]_
-
-## Comprendre le fonctionnement et participer au code de Semapps
+# Comprendre le fonctionnement et participer au code de Semapps
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 
