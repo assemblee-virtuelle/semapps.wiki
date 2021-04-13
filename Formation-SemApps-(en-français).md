@@ -28,13 +28,6 @@ Au fur et à mesure de votre formation, merci de renseigner le Semapps de l'Arch
 * https://archipel.assemblee-virtuelle.org/#/Skill<br>
 Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitlab.io/cartosemapps/#https://data.virtual-assembly.org/sparql/) en filtrant "Person" et "skill".
 
-# Pré-requis
-
-**Maitriser GIT** : <br>
-* Formation GIT : [Présentation de GIT pour le projet Semapps](https://pad.lescommuns.org/rFTJQw55R-WTZUGRycb4sA#)
-* Créer son compte sur le Github de l'AV : https://github.com/assemblee-virtuelle/semapps
-* [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
-
 # Formation sur les briques SemApps
 
 ## Architecture globale de SemApps
