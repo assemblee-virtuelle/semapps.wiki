@@ -72,6 +72,8 @@ Lerna est un outil d'organisation des packages utilisant GIT et NPM.
 https://github.com/lerna/lerna
 
 ## Jena - Fuseki
+Jena est la base de donnée sémantique SPARQL utilisée dans Semapps.
+https://jena.apache.org/documentation/fuseki2/
 
 ## Node JS
 
