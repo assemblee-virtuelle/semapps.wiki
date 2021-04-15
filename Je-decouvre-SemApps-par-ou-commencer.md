@@ -42,6 +42,10 @@ _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet
  - Liste des canaux SemApps privés :
    - [AV SemApps Team](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/22/@)
    - [AV SemApps - Pérennité éco](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/47/@)
+ - Liste des canaux Assemblée Virtuelle publics pouvant être utiles aux membres du projet SemApps :
+   - [AV Accueil](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/24/@)
+   - [AV Opportunités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/52/@) pour le partage des nouvelles propositions de missions rémunérées.
+   - [AV Actualités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/23/@) important pour suivre les actus de l'AV
  
 ~~_Archive lien vers le [tutoriel Matrix/Riot/element](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#) utilisé pour nos discussions avant mars 2021._~~
 
