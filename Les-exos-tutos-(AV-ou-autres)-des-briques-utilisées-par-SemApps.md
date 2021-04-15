@@ -6,6 +6,7 @@ _Retour vers [[Formation SemApps (en français)]]_
 * Formation GIT : [Présentation de GIT pour le projet Semapps](https://pad.lescommuns.org/rFTJQw55R-WTZUGRycb4sA#)
 * Créer son compte sur le Github de l'AV : https://github.com/assemblee-virtuelle/semapps
 * [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
+* [Ma première Pull Request sur Semapps](https://pad.lescommuns.org/Xalc6G1jQgyKuPWdQxpFGw?view)
 
 # Comprendre le fonctionnement et participer au code de Semapps
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
