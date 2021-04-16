@@ -20,6 +20,7 @@
  - [Travail sur les WebACL](https://hackmd.io/LD_u-qoNQhm2p-UMEflTjg)
  - [[Coographie]]
  - [[Direct Container et Indirect Container]]
+ - [Définitions des templates dans SemApps](https://pad.lescommuns.org/DaWWXiwZSDqflfVyZrc9bw#)
 
 ## [[Nos outils ...]]
 
