@@ -8,6 +8,9 @@ _Retour vers [[Formation SemApps (en français)]]_
 * [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
 * [Ma première Pull Request sur Semapps](https://pad.lescommuns.org/Xalc6G1jQgyKuPWdQxpFGw?view)
 
+Voir aussi : <br>
+* [git branch, checkout, merge, push sur une branche distante staging du dépot Flodio](https://pad.lescommuns.org/TqbqiYFuQN2Bpn2VmxrsXg#)
+
 # Comprendre le fonctionnement et participer au code de Semapps
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
