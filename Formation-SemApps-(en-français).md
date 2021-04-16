@@ -51,16 +51,16 @@ Pour comprendre le web sémantique, vous avez :
 ## Savoir installer SemApps
 
 Voir les différents guides sur : .
-* Pour avoir un serveur Semapps "vide" fonctionnel : [https://semapps.org/](https://semapps.org/)
-- [Create your first LDP server](https://semapps.org/docs/guides/ldp-server)
-- [Add a Data Management System](https://semapps.org/docs/guides/dms)
-- [Create an ActivityPub server](https://semapps.org/docs/guides/activitypub) <br>
+* Pour avoir un serveur Semapps "vide" fonctionnel en local de votre machine : [https://semapps.org/](https://semapps.org/)
+> - [Create your first LDP server](https://semapps.org/docs/guides/ldp-server)
+> - [Add a Data Management System](https://semapps.org/docs/guides/dms)
+> - [Create an ActivityPub server](https://semapps.org/docs/guides/activitypub) <br>
 
 Dans la suite des exos/tutos, nous expliquerons comment contribuer au code de Semapps.
 
 Autres prises de notes autour de l'installation d'un serveur Semapps : 
-- [PAD d'installation du serveur de la FabMob](https://pad.lescommuns.org/KnlQ8rQBSaqKi1YkkTdJAQ?view)
-- [PAD d'installation du serveur Semapps en local pour Flodio](https://pad.lescommuns.org/YT5kSgLRRzSTRBKqlK5vmw#)
+- [PAD d'installation d'un serveur de prod Flodio](https://pad.lescommuns.org/KnlQ8rQBSaqKi1YkkTdJAQ?view)
+- [PAD d'installation du serveur en local pour Flodio](https://pad.lescommuns.org/YT5kSgLRRzSTRBKqlK5vmw#)
 - [Doc complete de Simon qui intègre tout, mais qui est plus complexe à lire](https://website-git-419guidepourinitialiserconfigureretdp-90041e.vercel.app/docs/guides/your_project/main) (à améliorer dans le temps...)
 
 ## Installer son environnement de dev
