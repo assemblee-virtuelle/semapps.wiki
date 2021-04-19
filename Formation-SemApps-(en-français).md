@@ -55,6 +55,7 @@ Voir les différents guides sur : .
 > - [Create your first LDP server](https://semapps.org/docs/guides/ldp-server)
 > - [Add a Data Management System](https://semapps.org/docs/guides/dms)
 > - [Create an ActivityPub server](https://semapps.org/docs/guides/activitypub) <br>
+* Pour installer rapidement un serveur ou un post local en utilisant le [Semapps-workbench](https://pad.lescommuns.org/CduVbOoETv2do_7G-G_4tA#)
 
 Dans la suite des exos/tutos, nous expliquerons comment contribuer au code de Semapps.
 
