@@ -30,8 +30,9 @@ Liste des "bonnes pratiques à connaitre" :
 
 ## Reactjs
 
-https://fr.reactjs.org/tutorial/tutorial.html<br>
-https://www.grafikart.fr/formations/react
+* https://fr.reactjs.org/tutorial/tutorial.html<br>
+* https://www.grafikart.fr/formations/react
+* [Note de la formation débutants du 19/04/2021 sur les hooks](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view#)
 
 ## JSX + Babel
 Syntaxe javascript plus lisible mais qui doit être traduit par un logiciel en JS (ici Babel).
