@@ -14,6 +14,7 @@ Voir aussi : <br>
 # Comprendre le fonctionnement et participer au code de Semapps
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
+* [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
 
 # Les briques techniques à connaitre
 ## Javascript / JSON
