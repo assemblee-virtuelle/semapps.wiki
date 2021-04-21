@@ -51,6 +51,7 @@ Pour comprendre le web sémantique, vous avez :
 ## Savoir installer SemApps
 
 Voir les différents guides sur : .
+* [Installer les pré-requis pour Semapps (Nodejs et docker](https://pad.lescommuns.org/q2CSehk5QT-VXyHNe0qzgw#)
 * Pour avoir un serveur Semapps "vide" fonctionnel en local de votre machine : [https://semapps.org/](https://semapps.org/)
 > - [Create your first LDP server](https://semapps.org/docs/guides/ldp-server)
 > - [Add a Data Management System](https://semapps.org/docs/guides/dms)
