@@ -102,6 +102,10 @@ https://moleculer.services/docs/0.14/moleculer-repl.html
 
 ## Vercel
 
+Vercel est un logiciel de déploiement de projet Javascript. Il acceptent presque tous les frameworks JS existants.
+Pour plus d'infos, voir : 
+* [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
+
 ## Redis (Cache)
 https://redis.io/
 
