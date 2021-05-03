@@ -15,6 +15,7 @@ Voir aussi : <br>
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 * [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
+* [Comment repartir avec une base Jena/Fuseki vierge ?](https://pad.lescommuns.org/n-m-24WmRMy3TpigPcK-gQ?view)
 
 # Les briques techniques à connaitre
 ## Javascript / JSON
