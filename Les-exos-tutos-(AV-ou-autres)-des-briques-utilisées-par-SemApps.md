@@ -16,6 +16,7 @@ Voir aussi : <br>
 * [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
 * [Comment repartir avec une base Jena/Fuseki vierge ?](https://pad.lescommuns.org/n-m-24WmRMy3TpigPcK-gQ?view)
+* [Comment transférer le contenu d'un dataset d'un projet Semapps à un autre ?](https://pad.lescommuns.org/8XDZCm-oQUGtLStysXfPsA#)
 
 # Les briques techniques à connaitre
 ## Javascript / JSON
