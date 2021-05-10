@@ -66,13 +66,15 @@ Les deux librairies sont une implémentation de Redux, mais **seulement la deuxi
 
 ## React-Admin
 
-- https://marmelab.com/react-admin/Tutorial.html
+- Tutoriel : https://marmelab.com/react-admin/Tutorial.html
 
 - Ici, un tutoriel pour comprendre comment personnaliser un thème
 https://marmelab.com/blog/2020/09/11/react-admin-tutorials-build-your-own-theme.html
 
 - React-Admin se base sur Material-UI, pour créer des composants...
 https://material-ui.com/customization/theming/
+
+Présentation aux débutants le 10/05/2021 : 
 
 ## Lerna
 Lerna est un outil d'organisation des packages utilisant GIT et NPM.
