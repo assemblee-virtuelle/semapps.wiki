@@ -83,7 +83,7 @@ Autres prises de notes autour de l'installation d'un serveur Semapps :
 Nous conseillons vivement d'**installer un Linux** pour ne pas perdre son temps avec des "windowseries" et surtout, pour partager le même environnement que les autres développeurs.<br>
 En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), VisualStudio, Sublimtext, WebStorm...
 
-## FAQ technique
+## FAQ technique / tutoriels
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 * [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
