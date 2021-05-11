@@ -48,6 +48,17 @@ Pour comprendre le web sémantique, vous avez :
 * [Cours sur le format OWL](https://www6.inrae.fr/mia-paris/content/download/4478/42224/version/1/file/cours+OWL.pdf)
 * [Tuto sur le JSON/LD](https://pad.lescommuns.org/y3uedIYwSs-1K8FmZIoTHA#)
 
+# Pré-requis GIT
+
+**Il est impératif de maitriser GIT pour installer Semapps** : <br>
+* Formation GIT : [Présentation de GIT pour le projet Semapps](https://pad.lescommuns.org/rFTJQw55R-WTZUGRycb4sA#)
+* Créer son compte sur le Github de l'AV : https://github.com/assemblee-virtuelle/semapps
+* [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
+* [Ma première Pull Request sur Semapps](https://pad.lescommuns.org/Xalc6G1jQgyKuPWdQxpFGw?view)
+
+Voir aussi : <br>
+* [git branch, checkout, merge, push sur une branche distante staging du dépot Flodio](https://pad.lescommuns.org/TqbqiYFuQN2Bpn2VmxrsXg#)
+
 # Installer SemApps
 
 Voir les différents guides sur : .
@@ -65,24 +76,14 @@ Autres prises de notes autour de l'installation d'un serveur Semapps :
 - [PAD d'installation du serveur en local pour Flodio](https://pad.lescommuns.org/YT5kSgLRRzSTRBKqlK5vmw#)
 - [Doc complete de Simon qui intègre tout, mais qui est plus complexe à lire](https://website-git-419guidepourinitialiserconfigureretdp-90041e.vercel.app/docs/guides/your_project/main) (à améliorer dans le temps...)
 
-# Contribuer au code de Semapps
-## Pré-requis GIT
-
-**Il est impératif de maitriser GIT** : <br>
-* Formation GIT : [Présentation de GIT pour le projet Semapps](https://pad.lescommuns.org/rFTJQw55R-WTZUGRycb4sA#)
-* Créer son compte sur le Github de l'AV : https://github.com/assemblee-virtuelle/semapps
-* [Comment créer sa pair de clés de sécurité pour accéder au github](https://pad.lescommuns.org/PloYX2eLS-i3aTfd0h787w#)
-* [Ma première Pull Request sur Semapps](https://pad.lescommuns.org/Xalc6G1jQgyKuPWdQxpFGw?view)
-
-Voir aussi : <br>
-* [git branch, checkout, merge, push sur une branche distante staging du dépot Flodio](https://pad.lescommuns.org/TqbqiYFuQN2Bpn2VmxrsXg#)
+# Comprendre le fonctionnement et participer au code de Semapps
 
 ## Installer son environnement de dev
 
 Nous conseillons vivement d'**installer un Linux** pour ne pas perdre son temps avec des "windowseries" et surtout, pour partager le même environnement que les autres développeurs.<br>
 En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code comme Atom (gratuit), VisualStudio, Sublimtext, WebStorm...
 
-# Comprendre le fonctionnement et participer au code de Semapps
+## FAQ technique
 * [Comment lancer et participer à un projet Semapps (Archipel)](https://pad.lescommuns.org/njtB4M-NRtOkMSoToKAArw?view)
 * [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
 * [Comment ajouter des classes dans Semapps](https://pad.lescommuns.org/PoW1qZkNRe-Zdt98RtaFlQ#)
