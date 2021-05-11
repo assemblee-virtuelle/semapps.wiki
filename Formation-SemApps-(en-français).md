@@ -48,7 +48,7 @@ Pour comprendre le web sémantique, vous avez :
 * [Cours sur le format OWL](https://www6.inrae.fr/mia-paris/content/download/4478/42224/version/1/file/cours+OWL.pdf)
 * [Tuto sur le JSON/LD](https://pad.lescommuns.org/y3uedIYwSs-1K8FmZIoTHA#)
 
-# Savoir installer SemApps
+# Installer SemApps
 
 Voir les différents guides sur : .
 * [Installer les pré-requis pour Semapps (Nodejs et docker](https://pad.lescommuns.org/q2CSehk5QT-VXyHNe0qzgw#)
@@ -89,8 +89,8 @@ En plus de l'installation de SemApps, vous aurez besoin d'un éditeur de code co
 * [Comment repartir avec une base Jena/Fuseki vierge ?](https://pad.lescommuns.org/n-m-24WmRMy3TpigPcK-gQ?view)
 * [Comment transférer le contenu d'un dataset d'un projet Semapps à un autre ?](https://pad.lescommuns.org/8XDZCm-oQUGtLStysXfPsA#)
 
-# Les briques techniques du code Semapps
-## Javascript / JSON
+## Les briques techniques indispensables
+### Javascript / JSON
 
 Liste des "bonnes pratiques à connaitre" :
 * Le JSON, ici un site pour trouver des exemples : https://jsonplaceholder.typicode.com/users
@@ -102,43 +102,39 @@ Liste des "bonnes pratiques à connaitre" :
 * En gros, il faut connaitre à minima la norme [ecmascript-2015/ES6](https://www.w3schools.com/js/js_es6.asp)
 * Voir tuto de Grafikart : https://www.grafikart.fr/tutoriels/ecmascript-2015-757
 
-## Node JS
+### Node JS
 La partie Middleware de Semapps tourne sous Node JS.
 - https://oncletom.io/node.js/
 
-## Reactjs
+### Reactjs
 * https://fr.reactjs.org/tutorial/tutorial.html<br>
 * https://www.grafikart.fr/formations/react
 * [Note de la formation débutants du 19/04/2021 sur les hooks](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view#)
 
-## React-Admin
-
+### React-Admin
 - Tutoriel : https://marmelab.com/react-admin/Tutorial.html
-
 - Ici, un tutoriel pour comprendre comment personnaliser un thème
 https://marmelab.com/blog/2020/09/11/react-admin-tutorials-build-your-own-theme.html
-
 - React-Admin se base sur Material-UI, pour créer des composants...
 https://material-ui.com/customization/theming/
-
 Présentation [aux débutants le 10/05/2021](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view)
 
-## JSX + Babel
+### JSX + Babel
 Syntaxe javascript plus lisible mais qui doit être traduit par un logiciel en JS (ici Babel).
 Voir tuto ici : https://grafikart.fr/tutoriels/syntaxe-jsx-react-1314#autoplay
 https://babeljs.io/
 
-## Material UI
+### Material UI
 Framework de design sur lequel s'appuie React Admin. <br>
 Implémentation pour React admin de material design.
 
 https://material-ui.com/getting-started/supported-components/
 
-## JSS
+### JSS
 Material-ui utilise JSS, une solution "CSS-in-JS", pour apporter du style (CSS) à des composants.
 https://github.com/cssinjs/jss
 
-## Moleculer
+### Moleculer
 Framework pour faciliter le développement de microservice qui fonctionne par message (et sur différents serveurs).
 
 - https://moleculer.services/docs/0.14/usage.html
@@ -147,47 +143,44 @@ https://moleculer.services/docs/0.14/moleculer-repl.html
 
 [Tests dans Moleculer](https://pad.lescommuns.org/R-m9fpvpTCuaYFaht1FuwA#)
 
-# Autres notions annexes
-## Webpack
+### Jena - Fuseki
+Jena est la base de donnée sémantique SPARQL utilisée dans Semapps.
+https://jena.apache.org/documentation/fuseki2/
+
+### ActivityPub
+- https://fr.wikipedia.org/wiki/ActivityPub
+- Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
+
+# Autres briques/notions annexes
+### Webpack
 Nous n'utilisons pas directement webpack, mais une "sorte" de builder comme webpack. <br>
 https://grafikart.fr/formations/webpack
 
-## Boilerplate(s)
-
+### Boilerplate(s)
 Nous retrouvons dans le dossier "Boilerplate", tous les projets/instances Semapps.<br>
 On est plus dans notre cas sur le "concept" de boilerplate (littéralement "passe-partout"): https://en.wikipedia.org/wiki/Boilerplate_code <br>
 Que sur l'utilisation du projet de template https://html5boilerplate.com/<br>
 C'est une base de template sur laquelle on peut créer un projet.
 
-## Redux
+### Redux
 https://redux.js.org/
 
 Dans Semapps, deux librairies ont été utilisées : une ancienne (avant react admin), un récente (depuis react admin). <br>
 Les deux librairies sont une implémentation de Redux, mais **seulement la deuxième est maintenue**, car nous avons choisi d'utiliser react admin.
 
-## Lerna
+### Lerna
 Lerna est un outil d'organisation des packages utilisant GIT et NPM.
 https://github.com/lerna/lerna
 
-## Jena - Fuseki
-Jena est la base de donnée sémantique SPARQL utilisée dans Semapps.
-https://jena.apache.org/documentation/fuseki2/
-
-## ActivityPub
-
-- https://fr.wikipedia.org/wiki/ActivityPub
-- Rapport de stage en français d'un mec de Framasoft : https://frama.link/ActivityPubTech
-
-## Vercel
-
-Vercel est un logiciel de déploiement de projet Javascript. Il acceptent presque tous les frameworks JS existants.
+### Vercel
+Vercel est un logiciel en ligne de déploiement de projet Javascript. Il acceptent presque tous les frameworks JS existants.
 Pour plus d'infos, voir : 
 * [Comment déployer un serveur Semapps en prod ?](https://pad.lescommuns.org/JvnxccNVTbuNrEeXM5JVCQ#)
 
-## Redis (Cache)
+### Redis (Cache)
 https://redis.io/
 
-## Flodio
+### Flodio
 
 Flodio est une application qui peut se connecter à Semapps pour représenter ses données sous forme de graph en réseau.<br>
 http://flod.io<br>
