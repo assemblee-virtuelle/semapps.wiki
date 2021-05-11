@@ -13,7 +13,6 @@
 # Les formations
  - **[Je découvre SemApps, par où commencer ? Organisation de l'équipe...](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-SemApps-par-ou-commencer)**
  - [[Formation SemApps (en français)]]
- > - [Les exos tutos (AV ou autres) des briques utilisées par SemApps](https://github.com/assemblee-virtuelle/semapps/wiki/Les-exos-tutos-%28AV-ou-autres%29-des-briques-utilis%C3%A9es-par-SemApps)
  - [Notes relatives aux séances de formation SemApps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view)
 
 # Sujets techniques
