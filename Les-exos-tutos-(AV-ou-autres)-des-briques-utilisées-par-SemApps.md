@@ -48,6 +48,10 @@ Implémentation pour React admin de material design.
 
 https://material-ui.com/getting-started/supported-components/
 
+## JSS
+Material-ui utilise JSS, une solution "CSS-in-JS", pour apporter du style (CSS) à des composants.
+https://github.com/cssinjs/jss
+
 ## Webpack
 Nous n'utilisons pas directement webpack, mais une "sorte" de builder comme webpack. <br>
 https://grafikart.fr/formations/webpack
