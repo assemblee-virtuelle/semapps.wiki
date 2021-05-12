@@ -10,9 +10,9 @@ Pour plus d'informations sur le rêve du dragon, [vous pouvez lire ce petit eboo
 
 ## Prochaine réunion
 
-La prochaine réunion se tiendra le **28 avril 2021 (14h30-16h30 max)** et concernera la phase **Rétrospective**.
+La prochaine réunion se tiendra le **26 mai 2021 (14h30-16h30 max)** et concernera la phase **Rêve**.
 
-A priori ce sera une **réunion de gouvernance**.
+Les idées et envies pour cette inspiration peuvent être partagées dès maintenant avec le Rôle facilitation.
 
 ## Réunions passées
 
@@ -29,9 +29,10 @@ A priori ce sera une **réunion de gouvernance**.
 ### Action
 
  - [[Réunion gestion par tensions 03/02/2021]]
- - **[[Réunion gestion par tensions 14/04/2021]]**
+ - [[Réunion gestion par tensions 14/04/2021]]
 
 ### Célébration / rétrospective (revenir sur ce qui a été fait et sur les process)
+ - **[[Réunion gouvernance du 25/04/2021 et 12/05/2021]]**
  - [[Réunion rétrospective du 03/03/2021]]
 
 _Page dédié pour les comptes-rendus gouvernance:_ [[Réunions gouvernance SemApps]]
