@@ -2,8 +2,8 @@ Bienvenu dans la formations SemApps (en français).
 Vous trouverez ci-dessous des liens permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps. <br>
 Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 
-[Présentation de semapps](https://pad.lescommuns.org/GFt17a4NRVW0DMlKC7Be7g#) (vue utilisateur + Architecture technique globale)
-[Les concepts fondateurs autour de Semapps](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
+1. [Présentation de semapps](https://pad.lescommuns.org/GFt17a4NRVW0DMlKC7Be7g#) (vue utilisateur + Architecture technique globale)
+2. [Les concepts fondateurs autour de Semapps](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
 
 # Pré-requis GIT
 
