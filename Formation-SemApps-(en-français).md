@@ -2,23 +2,7 @@
 
 Bienvenu dans les formations SemApps.
 L'objectif est de lister ci-dessous un contenu (ou des liens) permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps.
-
-# Outils de communication
-
-Pour faciliter les échanges entre les débutants qui rencontrent des problèmes et l'équipe SemApps, rendez-vous sur le salon spécifique aux débutants sur Hubl [AV SemApps Débutants](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/34/@) ; toutes les informations de connexion sont [ICI](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-SemApps-par-ou-commencer#les-canaux-de-discussion).
-
-Pour la prise de note, c'est ici : 
-[Notes des réunions pour débutants Semapps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g#)
-
-# Suivi de la courbe d'apprentissage
-
-Au fur et à mesure de votre formation, merci de renseigner le Semapps de l'Archipel au niveau des compétences : 
-* https://archipel.assemblee-virtuelle.org/#/Skill<br>
-Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitlab.io/cartosemapps/#archipel) en filtrant "Person" et "skill".
-
-# Présentation de semapps (vue utilisateur + Architecture technique globale)
-* Voici une [présentation effectuée au SemWebPro en 2020](https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit)
-* [Vidéo du meetup Semapps du 20/03/2020](https://www.youtube.com/playlist?list=PLw8CdIbrt0JGevxI0q4iOwXWEgO-oHUwd)
+Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 
 # Les concepts fondateurs autour de Semapps
 
