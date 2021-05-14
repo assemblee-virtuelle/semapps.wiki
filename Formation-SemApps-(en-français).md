@@ -4,6 +4,10 @@ Bienvenu dans les formations SemApps.
 L'objectif est de lister ci-dessous un contenu (ou des liens) permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps.
 Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 
+# Présentation de semapps (vue utilisateur + Architecture technique globale)
+* Voici une [présentation effectuée au SemWebPro en 2020](https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit)
+* [Vidéo du meetup Semapps du 20/03/2020](https://www.youtube.com/playlist?list=PLw8CdIbrt0JGevxI0q4iOwXWEgO-oHUwd)
+
 # Les concepts fondateurs autour de Semapps
 
 **Le Web Sémantique / LDP / SPARQL / JSON-LD**
