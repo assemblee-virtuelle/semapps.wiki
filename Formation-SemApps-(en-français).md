@@ -1,28 +1,9 @@
-# Présentation
-
-Bienvenu dans les formations SemApps.
-L'objectif est de lister ci-dessous un contenu (ou des liens) permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps.
+Bienvenu dans la formations SemApps (en français).
+Vous trouverez ci-dessous des liens permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps. <br>
 Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 
-# Présentation de semapps (vue utilisateur + Architecture technique globale)
-* Voici une [présentation effectuée au SemWebPro en 2020](https://docs.google.com/presentation/d/17gOijhUaTqHybWh1ht72E65psVz1jRxqXKdIeACvI6Q/edit)
-* [Vidéo du meetup Semapps du 20/03/2020](https://www.youtube.com/playlist?list=PLw8CdIbrt0JGevxI0q4iOwXWEgO-oHUwd)
-
-# Les concepts fondateurs autour de Semapps
-
-**Le Web Sémantique / LDP / SPARQL / JSON-LD**
-
-* Petite [vidéo sur le Linked-data](https://www.youtube.com/watch?v=4x_xzT5eF5Q)
-Pour comprendre le web sémantique, vous avez : 
-* https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique
-* Le MOOC https://www.fun-mooc.fr/courses/course-v1:inria+41002+self-paced/about
-* Les tutos de Yannick sur : 
-  * [le Web sémantique / la sémantisation des données](https://pad.lescommuns.org/yKn4_-IOQKC7SZPErazTwQ?view#)
-  * [le distribué / LDP](https://pad.lescommuns.org/EyjrWhRuSmCqjwlcawIzTA#)
-  * [Vulgarisation de la spécification LDP pour Semapps](https://pad.lescommuns.org/9RpnwYZ6QaWoCPKG08iAUg#)
-* [Tutoriel SPARQL](https://jena.apache.org/tutorials/sparql.html)
-* [Cours sur le format OWL](https://www6.inrae.fr/mia-paris/content/download/4478/42224/version/1/file/cours+OWL.pdf)
-* [Tuto sur le JSON/LD](https://pad.lescommuns.org/y3uedIYwSs-1K8FmZIoTHA#)
+[Présentation de semapps](https://pad.lescommuns.org/GFt17a4NRVW0DMlKC7Be7g#) (vue utilisateur + Architecture technique globale)
+[Les concepts fondateurs autour de Semapps](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
 
 # Pré-requis GIT
 
