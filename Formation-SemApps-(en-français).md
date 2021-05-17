@@ -5,7 +5,7 @@ Vous trouverez ci-dessous des liens permettant à un.e nouveau.elle developpeur.
 Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 
 1. [Présentation de semapps](https://pad.lescommuns.org/GFt17a4NRVW0DMlKC7Be7g#)
-2. [Les concepts fondateurs autour de Semapps](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
+2. [Les concepts fondateurs autour de Semapps (web sémantique...)](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
 3. [Pré-requis GIT](https://pad.lescommuns.org/HWTUEpTPQOiTgZUwaSWN1w#)
 4. [Installer SemApps en local (Démo)](https://pad.lescommuns.org/GbLfndEWSkauXKacC5KJQg#)
 5. [Participer au code de Semapps](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
