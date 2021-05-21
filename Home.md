@@ -9,6 +9,7 @@
  - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
  - [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
  - [[Réunions gouvernance SemApps]]
+ - [[Réunion pérennité économique et produit]]
 
 # Les formations
  - **[Je découvre SemApps, par où commencer ? Organisation de l'équipe...](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-SemApps-par-ou-commencer)**
