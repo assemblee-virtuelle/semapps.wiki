@@ -31,21 +31,22 @@ _Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet
 
 ## Les canaux de discussion
 
- - Nous utilisons [Hubl](https://virtual-assembly.hubl.world) pour nos discussions à partir de mars 2021.
+ - Nous utilisons [le Chat des communs](https://chat.lescommuns.org/) pour nos discussions à partir de juin 2021.
+ - Nous utilisions [Hubl](https://virtual-assembly.hubl.world) pour nos discussions à partir de mars à mai 2021.
    - Si vous n'avez pas de comptes, veuillez demander une invitation en nous écrivant à https://www.virtual-assembly.org/contact/ ou en demandant à Sébastien Rosset (https://semapps.org/docs/governance/team).
    - Si vous avez un compte, il suffit de chercher les cercles SemApps et de les rejoindre.
    - [Tutoriel pour accéder au nouveau chat de l’Assemblée Virtuelle sur Hubl](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#)
  - Liste des canaux SemApps publics :
-   - [AV SemApps](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/8/@)
-   - [AV SemApps Dev](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/45/@)
-   - [AV SemApps Débutants](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/34/@)
+   - [Hubl AV SemApps](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/8/@)
+   - ~~[Hubl AV SemApps Dev](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/45/@)~~ => [semapps_dev](https://chat.lescommuns.org/channel/semapps_dev)
+   - ~~[Hubl AV SemApps Débutants](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/34/@)~~ => [semapps_debutant](https://chat.lescommuns.org/channel/semapps_debutant)
  - Liste des canaux SemApps privés :
-   - [AV SemApps Team](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/22/@)
-   - [AV SemApps - Pérennité éco](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/47/@)
+   - ~~[Hubl AV SemApps Team](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/22/@)~~ => [semapps_equipe](https://chat.lescommuns.org/channel/semapps_equipe)
+   - [Hubl AV SemApps - Pérennité éco](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/47/@)
  - Liste des canaux Assemblée Virtuelle publics pouvant être utiles aux membres du projet SemApps :
-   - [AV Accueil](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/24/@)
-   - [AV Opportunités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/52/@) pour le partage des nouvelles propositions de missions rémunérées.
-   - [AV Actualités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/23/@) important pour suivre les actus de l'AV
+   - [Hubl AV Accueil](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/24/@)
+   - [Hubl AV Opportunités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/52/@) pour le partage des nouvelles propositions de missions rémunérées.
+   - [Hubl AV Actualités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/23/@) important pour suivre les actus de l'AV
  
 ~~_Archive lien vers le [tutoriel Matrix/Riot/element](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#) utilisé pour nos discussions avant mars 2021._~~
 
