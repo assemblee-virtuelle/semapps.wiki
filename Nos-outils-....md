@@ -13,7 +13,8 @@
 
 ## Assemblée virtuelle
 
- - **[Hubl](https://virtual-assembly.hubl.world)** : [tutoriel](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#)
+ - ~~**[Hubl](https://virtual-assembly.hubl.world)**~~ : [tutoriel](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#)
+ - **[Chats des communs](https://chat.lescommuns.org/channel/semapps_equipe)** : [Rocket.chat](https://rocket.chat/)
  - **GDrive** : https://drive.google.com/drive/folders/0By8nyiKT594tc2FaaHFPaFlfNk0
  - **Github racine** : https://github.com/assemblee-virtuelle/ ([Notes de formations pair à pair sur git](https://pad.lescommuns.org/rFTJQw55R-WTZUGRycb4sA#))
  - ~~**Roam Research** : https://roamresearch.com/#/app/virtual-assembly~~
