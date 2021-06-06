@@ -8,5 +8,5 @@ Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 2. [Les concepts fondateurs autour de Semapps (web sémantique...)](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
 3. [Pré-requis GIT](https://pad.lescommuns.org/HWTUEpTPQOiTgZUwaSWN1w#)
 4. [Installer SemApps en local (Démo)](https://pad.lescommuns.org/GbLfndEWSkauXKacC5KJQg#)
-5. [Participer au code de Semapps](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
+5. [Participer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
 6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
