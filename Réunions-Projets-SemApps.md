@@ -19,7 +19,7 @@ Les idées et envies pour cette inspiration peuvent être partagées dès mainte
 ### Rêve / vision / idéation
 
  - [Réunion brainstorming Wordpress AV 26/05/2021](https://pad.lescommuns.org/c8eGIUKURb-ZCkuoCw1DOg?view)
- - [[Réunion brainstorming interface cercles AV 17/02/2021]]
+ - [[Réunion brainstorming interface AV 17/02/2021]]
  - [[Atelier cercle de rêve SemApps 17/03/2021]]
 
 ### Planification
