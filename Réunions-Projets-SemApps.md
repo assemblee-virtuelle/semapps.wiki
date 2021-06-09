@@ -10,7 +10,7 @@ Pour plus d'informations sur le rêve du dragon, [vous pouvez lire ce petit eboo
 
 ## Prochaine réunion
 
-La prochaine réunion se tiendra le **26 mai 2021 (14h30-16h30 max)** et concernera la phase **Rêve**.
+La prochaine réunion se tiendra le **7 juillet 2021 (14h30-16h30 max)** et concernera la phase **Action**.
 
 Les idées et envies pour cette inspiration peuvent être partagées dès maintenant avec le Rôle facilitation.
 
@@ -18,11 +18,13 @@ Les idées et envies pour cette inspiration peuvent être partagées dès mainte
 
 ### Rêve / vision / idéation
 
- - [[Réunion brainstorming interface AV 17/02/2021]]
+ - [Réunion brainstorming Wordpress AV 26/05/2021](https://pad.lescommuns.org/c8eGIUKURb-ZCkuoCw1DOg?view)
+ - [[Réunion brainstorming interface cercles AV 17/02/2021]]
  - [[Atelier cercle de rêve SemApps 17/03/2021]]
 
 ### Planification
 
+ - **[Réunion planning SemApps 09/06/2021](https://pad.lescommuns.org/3IQ_waK8QXy6Hh5yJPknCQ?view)**
  - [[Réunion planning SemApps 22/01/2021]]
  - [[Réunion planning SemApps 31/03/2021]]
 
@@ -32,7 +34,7 @@ Les idées et envies pour cette inspiration peuvent être partagées dès mainte
  - [[Réunion gestion par tensions 14/04/2021]]
 
 ### Célébration / rétrospective (revenir sur ce qui a été fait et sur les process)
- - **[[Réunion gouvernance du 25/04/2021 et 12/05/2021]]**
+ - [[Réunion gouvernance du 25/04/2021 et 12/05/2021]]
  - [[Réunion rétrospective du 03/03/2021]]
 
 _Page dédié pour les comptes-rendus gouvernance:_ [[Réunions gouvernance SemApps]]
