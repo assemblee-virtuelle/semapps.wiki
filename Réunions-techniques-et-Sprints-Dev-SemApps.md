@@ -4,6 +4,7 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 
 ## Réunions Sprints Dev
 
+- [Réunion Sprints Dev SemApps 18 juin 2021](https://pad.lescommuns.org/xmcYjMroS2uGBA2nY20xqQ)
 - [Réunion Sprints Dev SemApps 4 juin 2021](https://pad.lescommuns.org/wwiJ2lbBRmKk0Va7elhfcQ#)
 - [Réunion Sprints Dev SemApps 21 mai 2021](https://pad.lescommuns.org/G-BqJM_CQd6E-mJ7InaSXQ)
 - [Réunion Sprints Dev SemApps 7 mai 2021](https://pad.lescommuns.org/Q-Gf3Sz9T4ajpifl0mFNbw)
