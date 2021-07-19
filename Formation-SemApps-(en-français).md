@@ -1,6 +1,6 @@
 ![](https://pad.lescommuns.org/uploads/upload_026a0fa600061e1aa5f9cc6180795920.png)
 
-Bienvenu dans la formations SemApps (en français).
+Bienvenue dans la formations SemApps (en français).<br>
 Vous trouverez ci-dessous des liens permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps. <br>
 Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
 
