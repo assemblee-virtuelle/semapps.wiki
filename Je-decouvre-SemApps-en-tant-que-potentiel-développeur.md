@@ -7,12 +7,10 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
 ## Structure
 
  - Association [Assemblée virtuelle](http://virtual-assembly.org)
-     - il est fortement demandé d'en être membre pour faire partie du cercle de gestion du projet SemApps, mais il n'est nécessaire d'en être membre pour contribuer sur Github (mais on n'aura pas tous les droits dans ce cas).
-     - pour savoir qui est membre se rapporcher du bon rôle à l'AV. Voir aussi [l'équipe AV](https://www.virtual-assembly.org/lequipe/), même si elle n'est pas à jour.
-     - Elle a plus de 10 ans, il y a un CA en cours de renouveau avec définition des rôles en ce moment (début 2021).
-     - Multi-projets [lien](https://www.virtual-assembly.org/projets/) : dont SemApps
+     - N'importe qui peut participer au code sur ce Github, mais il est fortement demandé d'être membre de l'équipe Semapps pour participer à sa gouvernance. Pour cela, se rapprocher d'un membre de l'équipe.
+     - L'association utilise Semapps pour différents projets [lien](https://www.virtual-assembly.org/projets/)
      - Il y a un [code social](https://www.virtual-assembly.org/category/acteur/documents-legaux/) qui s'applique aux membres et à SemApps.
- - [SemApps](https://semapps.org/) : 
+     - [SemApps](https://semapps.org/) : 
      - c'est un projet de l'AV avec ses propres réunions, son [équipe](https://semapps.org/docs/governance/team) et ses [propres rôles](https://semapps.org/docs/governance/organisation-and-roles)
      - l'AV sert de pépinière au projet en assurant les démarches administratives (dont le dépôt des dossiers d'appels à subvention)
      - [[SemApps en quelques mots]]
