@@ -1,6 +1,6 @@
 ![](https://pad.lescommuns.org/uploads/upload_026a0fa600061e1aa5f9cc6180795920.png)
 
-Bienvenue dans la formations SemApps (en français).<br>
+Bienvenue dans la **formation SemApps (en français)**.<br>
 
 Dans cette formation, sont attendues 2 populations : 
 * Des personnes souhaitant comprendre ce qu'est Semapps et comment l'utiliser
