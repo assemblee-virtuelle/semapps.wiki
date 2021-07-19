@@ -2,6 +2,10 @@
 
 Bienvenue dans la formations SemApps (en français).<br>
 
+Dans cette formation, sont attendues 2 populations : 
+* Des personnes souhaitant comprendre ce qu'est Semapps et comment l'utiliser
+* Des personnes souhaitant participer au développement du code de Semapps.
+
 Vous trouverez ci-dessous des liens permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps. <br>
 
 Les point 1. et 2. peuvent suffir pour les personnes souhaitant avoir juste un vernis sur le web sémantique et Semapps.
