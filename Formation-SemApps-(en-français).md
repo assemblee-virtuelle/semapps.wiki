@@ -10,8 +10,6 @@ Les point 1. et 2. peuvent suffir pour les personnes souhaitant avoir juste un v
 
 De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur.se de monter en compétence sur toutes les briques techniques de SemApps. <br>
 
-Avant de commencer, merci de lire [[Je-decouvre-SemApps-par-ou-commencer]]
-
 1. [Présentation de semapps](https://pad.lescommuns.org/GFt17a4NRVW0DMlKC7Be7g#)
 2. [Les concepts fondateurs autour de Semapps (web sémantique...)](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
 3. [Pré-requis GIT](https://pad.lescommuns.org/HWTUEpTPQOiTgZUwaSWN1w#)
