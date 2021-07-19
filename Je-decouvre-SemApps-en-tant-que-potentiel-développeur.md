@@ -8,12 +8,12 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
 
  - Association [Assemblée virtuelle](http://virtual-assembly.org)
      - N'importe qui peut participer au code sur ce Github, mais il est fortement demandé d'être membre de l'équipe Semapps pour participer à sa gouvernance. Pour cela, se rapprocher d'un membre de l'équipe.
-     - L'association utilise Semapps pour différents projets [lien](https://www.virtual-assembly.org/projets/)
+     - L'association utilise Semapps pour différents [projets](https://www.virtual-assembly.org/projets/)
      - Il y a un [code social](https://www.virtual-assembly.org/category/acteur/documents-legaux/) qui s'applique aux membres et à SemApps.
-     - [SemApps](https://semapps.org/) : 
+     - Il existe un site web du projet [SemApps](https://semapps.org/) : 
      - c'est un projet de l'AV avec ses propres réunions, son [équipe](https://semapps.org/docs/governance/team) et ses [propres rôles](https://semapps.org/docs/governance/organisation-and-roles)
      - l'AV sert de pépinière au projet en assurant les démarches administratives (dont le dépôt des dossiers d'appels à subvention)
-     - [[SemApps en quelques mots]]
+     - Il existe aussi une [[Formation-SemApps-(en-français)]]
 
 ## Rituels (réunions/ateliers/rencontres)
 
