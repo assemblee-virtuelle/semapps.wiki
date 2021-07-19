@@ -35,18 +35,13 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
    - Si vous avez un compte, il suffit de chercher les cercles SemApps et de les rejoindre.
    - [Tutoriel pour accéder au nouveau chat de l’Assemblée Virtuelle sur Hubl](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#)
  - Liste des canaux SemApps publics :
-   - [Hubl AV SemApps](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/8/@)
-   - ~~[Hubl AV SemApps Dev](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/45/@)~~ => [semapps_dev](https://chat.lescommuns.org/channel/semapps_dev)
-   - ~~[Hubl AV SemApps Débutants](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/34/@)~~ => [semapps_debutant](https://chat.lescommuns.org/channel/semapps_debutant)
- - Liste des canaux SemApps privés :
-   - ~~[Hubl AV SemApps Team](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/22/@)~~ => [semapps_equipe](https://chat.lescommuns.org/channel/semapps_equipe)
-   - [Hubl AV SemApps - Pérennité éco](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/47/@)
- - Liste des canaux Assemblée Virtuelle publics pouvant être utiles aux membres du projet SemApps :
-   - [Hubl AV Accueil](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/24/@)
-   - [Hubl AV Opportunités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/52/@) pour le partage des nouvelles propositions de missions rémunérées.
-   - [Hubl AV Actualités](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/23/@) important pour suivre les actus de l'AV
+   - [semapps_equipe](https://chat.lescommuns.org/channel/semapps_equipe)
+   - [semapps_dev](https://chat.lescommuns.org/channel/semapps_dev)
+   - [semapps_debutant](https://chat.lescommuns.org/channel/semapps_debutant)
  
-~~_Archive lien vers le [tutoriel Matrix/Riot/element](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#) utilisé pour nos discussions avant mars 2021._~~
+**Archive des anciens outils**
+* lien vers le [tutoriel Matrix/Riot/element](https://pad.lescommuns.org/ZlVZ7FN_StOu7aqXg65vzw#) utilisé pour nos discussions avant mars 2021.
+* [Hubl AV Accueil](https://virtual-assembly.hubl.world/circles/@https%3A//api.virtual-assembly.hubl.world/circles/24/@), abandonné en juin 2021
 
 # Outils de communication spécifiques pour les débutants
 
