@@ -1,8 +1,8 @@
-# Je découvre SemApps, par où commencer ? ...
-
 **Auteurs** : Jérémy, Yannick au 17 février 2021 + mise à jour Jérémy au 1 avril 2021
 
-_Informations pour aider les nouveaux et nouvelles à l'inclusion dans le projet SemApps_
+## Introduction
+Vous souhaitez contribuer ?
+Cette page résume le contexte autour de l'équipe de développement de Semapps, pour vous aider à trouver votre place.
 
 ## Structure
 
