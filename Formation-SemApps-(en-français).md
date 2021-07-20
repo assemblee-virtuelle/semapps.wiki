@@ -17,5 +17,7 @@ De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur
 5. [Participer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
 6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
 
+A n'importe quel moment, vous pourrez préciser vos compétences/connaissances sur Semapps sur ce [sondage](https://framadate.org/QxJavEYTdrD5bnQZ). Cela permettra à l'équipe de mieux connaitre la communauté et les efforts de vulgarisation nécessaires.
+
 ![](https://pad.lescommuns.org/uploads/upload_b5762e57186174220b54b250f4d678e6.png) <br>
 (Source : https://miro.com/app/board/o9J_l6FgKrw=/)
