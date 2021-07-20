@@ -18,3 +18,4 @@ De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur
 6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
 
 ![](https://pad.lescommuns.org/uploads/upload_b5762e57186174220b54b250f4d678e6.png)
+(Source : https://miro.com/app/board/o9J_l6FgKrw=/)
