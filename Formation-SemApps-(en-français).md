@@ -1,4 +1,4 @@
-![](https://pad.lescommuns.org/uploads/upload_026a0fa600061e1aa5f9cc6180795920.png)
+![](https://s3.standard.indie.host/pad-lescommuns-org/uploads/upload_026a0fa600061e1aa5f9cc6180795920.png)
 
 Bienvenue dans la **formation SemApps (en français)**.<br>
 
