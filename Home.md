@@ -12,7 +12,7 @@
  - [[Réunion pérennité économique et produit]]
 
 # Les formations
- - **[Je découvre SemApps, par où commencer ? Organisation de l'équipe...](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-SemApps-par-ou-commencer)**
+ - **[Je découvre SemApps, par où commencer ? Organisation de l'équipe...](https://github.com/assemblee-virtuelle/semapps/wiki/Je-decouvre-l'univers-de-la-contribution-%C3%A0-SemApps)**
  - [[Formation SemApps (en français)]]
  - [Notes relatives aux séances de formation SemApps](https://pad.lescommuns.org/N1U6q8xDSHGXw5sj5bYk6g?view)
  - [Mise en place d'un cache molecular sans les Web-ACL](https://github.com/assemblee-virtuelle/semapps/wiki/Documentation-Caches-Mol%C3%A9cular-sans-les-Web-ACL)
