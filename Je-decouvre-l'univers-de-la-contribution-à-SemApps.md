@@ -16,9 +16,10 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
 
 ## Rituels (réunions/ateliers/rencontres)
 
-* Tous les lundis à 15h-16h pour les **débutants** 
-* Un mardi de 17h à 19h une fois par mois pour la réunion globale Semapps
-* Un vendredi sur deux de 14h-15h30 pour le sprint review (technique et émotionnel).
+* Tous les lundis de 15h à 16h pour les **débutants** 
+* Un mardi de 17h à 19h une fois par mois pour la **réunion globale Semapps**
+* Un vendredi sur deux de 14h à 15h30 pour le **sprint review** (qu'a-t-on fait, que va-t-on faire, points + et -, amélioration).
+* Un vendredi sur deux de 14h à 15h30 pour un point technique **avancé**
 
 ## Les canaux de discussion
 
