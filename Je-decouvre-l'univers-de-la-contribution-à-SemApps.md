@@ -1,5 +1,3 @@
-**Auteurs** : Jérémy, Yannick au 17 février 2021 + mise à jour Jérémy au 1 avril 2021
-
 ## Introduction
 Vous souhaitez contribuer ?
 Cette page résume le contexte autour de l'équipe de développement de Semapps, pour vous aider à trouver votre place.
