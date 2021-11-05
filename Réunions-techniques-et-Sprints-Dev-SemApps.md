@@ -3,6 +3,7 @@ _Les réunions sprints SemApps ont été modifiés début 2021 pour suivre la [[
 # Réunions Dev SemApps
 
 ## Réunions Sprints Dev
+- [Réunion sprint dev SemApps 22/10/2021] -> Pas de CR ?
 - [Réunion sprint dev SemApps 24/09/2021] -> Pas de CR ?
 - [Réunion sprint dev SemApps 10/09/2021](https://pad.lescommuns.org/3-gEuv0dT9iwH6WeTOmq4g#)
 - [Réunion Sprints Dev SemApps 18 juin 2021](https://pad.lescommuns.org/xmcYjMroS2uGBA2nY20xqQ)
