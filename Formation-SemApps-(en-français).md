@@ -14,7 +14,7 @@ De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur
 2. [Les concepts fondateurs autour de Semapps (web sémantique...)](https://pad.lescommuns.org/_H-B1dDGQGWTPbS7KdyO6Q?view)
 3. [Pré-requis GIT](https://pad.lescommuns.org/HWTUEpTPQOiTgZUwaSWN1w#)
 4. [Installer SemApps en local (Démo)](https://pad.lescommuns.org/GbLfndEWSkauXKacC5KJQg#)
-5. [Participer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
+5. [Contribuer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
 6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
 
 ### Où en est la communauté Semapps ?
