@@ -29,6 +29,7 @@ Nous mettrons ci-dessous une liste de liens qui parlent de SemApps
  - [[Direct Container et Indirect Container]]
  - [Définitions des templates dans SemApps](https://pad.lescommuns.org/DaWWXiwZSDqflfVyZrc9bw#)
  - [3 mai 2021 Point documentations Semapps](https://pad.lescommuns.org/n3nDxBBAQyuSdCjPiAcr3A?view)
+ - [[Tutoriel documentation SemApps]]
 
 ## Archives des pages wiki semapps
 Les pages du wiki qui ne sont plus d'actualité.
