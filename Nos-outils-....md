@@ -9,7 +9,7 @@
  - **Wiki du projet** (comptes-rendus) : https://github.com/assemblee-virtuelle/semapps/wiki
  - **Site officiel** : https://semapps.org (dont documentation Docusaurus)
  - **Docusaurus** : [[Tutoriel documentation SemApps]]
- - **CodiMd** : Pour les CR de réunion... https://pad.lescommuns.org/ 
+ - **CodiMd/EdgeDoc** : Pour les CR de réunion... https://pad.lescommuns.org/ 
 
 ## Assemblée virtuelle
 
