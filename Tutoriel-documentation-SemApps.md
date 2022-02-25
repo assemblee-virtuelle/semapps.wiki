@@ -40,7 +40,8 @@
 		---
 		title: [le titre de votre page]
 		---
-		```
-		 
+		```		 
 	- Commitez et faites un pull request sur une branche dédiée. 
 	- Une fois validée par les reviewers que vous aurez identifié, mergez la pull request sur la branche master. 
+
+Suite à cette introduction, vous trouverez des documentations plus spécifiques sur la vie de ce Docusaurus [sur ce PAD](https://pad.lescommuns.org/XIQwNnq6Sxqz8tTjUNnsog)
