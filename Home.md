@@ -7,7 +7,7 @@ Voir la liste de nos différents outils de communication : [[Nos outils ...]]
 Si vous ne connaissez pas SemApps, c'est par ici : [[SemApps en quelques mots]]
 
 # Nos réunions
- - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
+ - Réunion Sprint le vendredi une fois sur deux **à 14h**, voir [les CR sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
  - [[Réunions gouvernance SemApps]]
  - [[Réunion pérennité économique et produit]]
 
