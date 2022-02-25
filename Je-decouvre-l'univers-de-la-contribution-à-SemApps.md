@@ -38,8 +38,11 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
  - **Kanban des chantiers** : https://github.com/assemblee-virtuelle/semapps/projects/5
  - **Kanban des rôles** : https://github.com/assemblee-virtuelle/semapps/projects/6
 
-# Suivi de la courbe d'apprentissage
+## Suivi de la courbe d'apprentissage
 
 Au fur et à mesure de votre formation, merci de renseigner le Semapps de l'Archipel au niveau des compétences : 
 * https://archipel.assemblee-virtuelle.org/#/Skill<br>
 Vous pourrez ensuite les visualiser sur la [CartoSemapps](https://fluidlog.gitlab.io/cartosemapps/#archipel) en filtrant "Person" et "skill".
+
+## Maintenance du site SemApps.org
+* [[Tutoriel-Docusaurus-pour-le-site-SemApps.org]]
