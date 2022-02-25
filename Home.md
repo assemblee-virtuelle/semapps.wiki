@@ -1,6 +1,6 @@
 **[PAD temporaire](https://pad.lescommuns.org/Igv66kBATH21wlleHFqA5A#)** pour saisir les notes pendant les réunions avant archivage sur ce wiki.
 
-> Le rangement de ces pages est faite en autonomie par ses utilisateurs avec une confiance a priori, ne pas hésiter à informer des gros changements sur le canal SemApps - Team.  _Les notes sont par défaut sauvegardées ici dans Github afin d'essayer dans la mesure du possible de ne pas multiplier les outils. Toutefois, libre à chacun de ne pas recopier le compte-rendu ici mais plutôt de donner un lien vers le pad ou le wiki où se trouve la discussion. Ça peut être cohérent pour les pads voués à être souvent modifiés ou partagés avec d'autres organisations._
+> Le rangement de ces pages est faite en autonomie par ses utilisateurs avec une confiance a priori, ne pas hésiter à informer des gros changements sur le canal [Semapps Equipe](https://chat.lescommuns.org/channel/semapps_equipe).  _Les notes sont soit dans le wiki, soit sur un PAD._
 
 # [[SemApps en quelques mots]]
 
