@@ -8,3 +8,4 @@ Nous mettrons sur cette page la liste des liens qui ne sont plus d'actualité.
 * [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
 * [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
 * [[Coographie]]
+* [[Nos-outils]] ne contient rien de très utile qui ne soit déjà présent...
