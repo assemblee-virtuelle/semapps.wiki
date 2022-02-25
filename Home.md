@@ -2,15 +2,15 @@
 
 # Nos outils
 Vous vous trouvez sur un des outils de communication sur SemApps, il y en a d'autres ! 
-[[Nos outils ...]]
+ [[Nos outils ...]]
 
 # Introduction sur SemApps
 Si vous ne connaissez pas SemApps, c'est par ici : 
-[[SemApps en quelques mots]]
+ [[SemApps en quelques mots]]
 
 # Comment contribuer ?
 Pour connaitre l'organisation de l'équipe, les réunions, etc... 
-[[Je-decouvre-l'univers-de-la-contribution-à-SemApps]]
+ [[Je-decouvre-l'univers-de-la-contribution-à-SemApps]]
 
 # CR de réunions
  - CR des réunions sprint review : voir [les CR sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
