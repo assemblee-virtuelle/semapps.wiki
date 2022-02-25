@@ -7,3 +7,4 @@ Nous mettrons sur cette page la liste des liens qui ne sont plus d'actualité.
 * [[Réunions Projets SemApps]] (à partir de 2021 -> Septembre 2021)
 * [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
 * [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
+* [[Coographie]]
