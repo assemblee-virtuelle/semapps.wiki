@@ -13,7 +13,7 @@ Pour connaitre l'organisation de l'équipe, les réunions, etc...
  [[Je-decouvre-l'univers-de-la-contribution-à-SemApps]]
 
 # CR de réunions
- - CR des réunions sprint review : voir [les CR sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
+ - [CR des réunions sprint review sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
  - [[Réunions gouvernance SemApps]]
  - [[Réunion pérennité économique et produit]]
 
