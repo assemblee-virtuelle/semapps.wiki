@@ -1,9 +1,5 @@
 > Le rangement de ces pages est faite en autonomie par ses utilisateurs avec une confiance a priori, ne pas hésiter à informer des gros changements sur le canal [Semapps Equipe](https://chat.lescommuns.org/channel/semapps_equipe).  _Les notes sont soit dans le wiki, soit sur un PAD._
 
-# Nos outils
-Vous vous trouvez sur un des outils de communication sur SemApps, il y en a bien d'autres ! 
-* [[Nos outils ...]]
-
 # Introduction sur SemApps
 Si vous ne connaissez pas SemApps, c'est par ici : 
 * [[SemApps en quelques mots]]
