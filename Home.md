@@ -1,5 +1,3 @@
-**[PAD temporaire](https://pad.lescommuns.org/Igv66kBATH21wlleHFqA5A#)** pour saisir les notes pendant les réunions avant archivage sur ce wiki.
-
 > Le rangement de ces pages est faite en autonomie par ses utilisateurs avec une confiance a priori, ne pas hésiter à informer des gros changements sur le canal [Semapps Equipe](https://chat.lescommuns.org/channel/semapps_equipe).  _Les notes sont soit dans le wiki, soit sur un PAD._
 
 # [[SemApps en quelques mots]]
@@ -24,4 +22,5 @@
 
 ## [[Nos outils ...]]
 
-_Archives **pour information** : [SemApps Tableau de Bord Roam Research](https://roamresearch.com/#/app/virtual-assembly/page/af0djawNO)_
+## Archives des pages wiki semapps
+[[Archives-du-wiki-semapps]]
