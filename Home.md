@@ -6,15 +6,18 @@ Voir la liste de nos différents outils de communication : [[Nos outils ...]]
 # Introduction sur SemApps
 Si vous ne connaissez pas SemApps, c'est par ici : [[SemApps en quelques mots]]
 
-# Nos réunions
- - Réunion Sprint le vendredi une fois sur deux **à 14h**, voir [les CR sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
+# Comment contribuer ?
+[[Je-decouvre-l'univers-de-la-contribution-à-SemApps]]
+
+# CR de réunions
+ - CR des réunions sprint review : voir [les CR sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
  - [[Réunions gouvernance SemApps]]
  - [[Réunion pérennité économique et produit]]
 
 # Les formations / débutants
  - [[Formation SemApps (en français)]]
 
-# Sujets techniques
+# Actus
  - [Lexique et Feuille de route 2022](https://pad.lescommuns.org/JB4oKkzSQdyFwvDLC6jJnA?view)
  - [Travail sur les WebACL](https://hackmd.io/LD_u-qoNQhm2p-UMEflTjg)
  - [[Coographie]]
