@@ -1,4 +1,4 @@
-Document de référence : https://semapps.org/docs/governance/organisation-and-roles
+Document de référence : https://semapps.org/docs/about
 
 - Depuis 2022, voir : https://forums.assemblee-virtuelle.org/t/renouvellement-de-la-gouvernance-semapps/477
 - [[Réunion Gouvernance SemApps 7 janvier 2021]]   
