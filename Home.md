@@ -1,9 +1,12 @@
 > Le rangement de ces pages est faite en autonomie par ses utilisateurs avec une confiance a priori, ne pas hésiter à informer des gros changements sur le canal [Semapps Equipe](https://chat.lescommuns.org/channel/semapps_equipe).  _Les notes sont soit dans le wiki, soit sur un PAD._
 
-# [[SemApps en quelques mots]]
+# Nos outils
+Voir la liste de nos différents outils de communication : [[Nos outils ...]]
 
-# Les réunions
- - [[Réunions Projets SemApps]] (à partir de 2021)
+# Introduction sur SemApps
+Si vous ne connaissez pas SemApps, c'est par ici : [[SemApps en quelques mots]]
+
+# Nos réunions
  - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
  - [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
  - [[Réunions gouvernance SemApps]]
@@ -19,8 +22,6 @@
  - [[Direct Container et Indirect Container]]
  - [Définitions des templates dans SemApps](https://pad.lescommuns.org/DaWWXiwZSDqflfVyZrc9bw#)
  - [3 mai 2021 Point documentations Semapps](https://pad.lescommuns.org/n3nDxBBAQyuSdCjPiAcr3A?view)
-
-## [[Nos outils ...]]
 
 ## Archives des pages wiki semapps
 [[Archives-du-wiki-semapps]]
