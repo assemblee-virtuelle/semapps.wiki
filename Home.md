@@ -8,7 +8,6 @@ Si vous ne connaissez pas SemApps, c'est par ici : [[SemApps en quelques mots]]
 
 # Nos réunions
  - [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
- - [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
  - [[Réunions gouvernance SemApps]]
  - [[Réunion pérennité économique et produit]]
 
