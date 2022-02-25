@@ -1,5 +1,3 @@
-# Tutoriel documentation SemApps
-
 **ATTENTION**: document de référence en Anglais : https://semapps.org/docs/contribute/documentation
 
 ## Introduction 
