@@ -6,4 +6,4 @@ Nous mettrons sur cette page la liste des liens qui ne sont plus d'actualité.
 * [SemApps Tableau de Bord Roam Research](https://roamresearch.com/#/app/virtual-assembly/page/af0djawNO)_
 * [[Réunions Projets SemApps]] (à partir de 2021 -> Septembre 2021)
 * [[Réunions Sprints SemApps]] (jusqu'à fin 2020)
- 
+* [[Réunions techniques et Sprints Dev SemApps]] (le vendredi à partir de 2021)
