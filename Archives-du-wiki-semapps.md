@@ -1,0 +1,6 @@
+# Pourquoi cette page ?
+L'objectif est de conserver une trace du passé, mais de ne pas mettre en avant ces pages pour ne voir que l'essentiel.
+Nous mettrons sur cette page la liste des liens qui ne sont plus d'actualité.
+
+# Liste des liens archivés
+
