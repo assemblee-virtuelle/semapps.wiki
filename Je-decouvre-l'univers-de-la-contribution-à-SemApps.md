@@ -10,7 +10,7 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
 * Pour participer à sa gouvernance et à la gestion du projet, contactez un membre de l'équipe, en ouvrant un compte sur le chat [#semapps_equipe](https://chat.lescommuns.org/channel/semapps_equipe) et en rejoignant le salon.
 * Pour connaitre les projets qui utilisent SemApps, voir [Projets sur le site de l'AV](https://www.virtual-assembly.org/projets/) ou https://meta.flod.io.
 * Il y a un [code social](https://www.virtual-assembly.org/category/acteur/documents-legaux/) qui s'applique aux membres et à SemApps.
-* C'est un projet de l'AV avec ses propres réunions, son [équipe](https://semapps.org/docs/about) et ses [propres rôles](https://semapps.org/docs/about)
+* SemApps est un projet de l'AV avec ses propres réunions, son [équipe](https://semapps.org/docs/about) et ses [propres rôles](https://semapps.org/docs/about)
 * L'AV sert de pépinière au projet en assurant les démarches administratives (dont le dépôt des dossiers d'appels à subvention)
 * La SCIC [Data-Players](https://data-players.com/) participe au projet SemApps
 * Il existe une [[Formation-SemApps-(en-français)]] pour permettre aux débutants de contribuer au projet.
