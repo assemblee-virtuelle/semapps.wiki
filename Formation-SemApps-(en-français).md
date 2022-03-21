@@ -17,7 +17,7 @@ De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur
 5. [Contribuer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
 6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
 
-Voir aussi : [Tutoriels SemApps](https://pad.lescommuns.org/semapps-tutos)
+Voir aussi : [Tutoriels SemApps](https://pad.lescommuns.org/semapps-tutos) (En cours...)
 
 ### Où en est la communauté Semapps ?
 A n'importe quel moment, vous pourrez préciser vos compétences/connaissances sur Semapps sur ce [sondage](https://framadate.org/QxJavEYTdrD5bnQZ). Cela permettra à l'équipe de mieux connaitre la communauté et les efforts de vulgarisation nécessaires.
