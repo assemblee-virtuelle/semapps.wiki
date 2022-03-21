@@ -17,7 +17,7 @@ Cette page résume le contexte autour de l'équipe de développement de Semapps,
 
 ## Rituels (réunions/ateliers/rencontres)
 
-* Tous les lundis, à 15h (pendant 15-20 min), **le weekly** (on dit ce qu'on souhaite faire dans la semaine), suivi, si besoin d'un point **débutants**
+* Tous les lundis, à 15h30 (pendant 15-20 min), **le weekly** (on dit ce qu'on souhaite faire dans la semaine), suivi, si besoin d'un point **débutants**
 * Un mardi de 17h à 19h une fois par mois pour la **réunion de gouvernance Semapps**
 * Un vendredi sur deux de 14h à 15h30 pour le **sprint review** (qu'a-t-on fait, que va-t-on faire, points + et -, amélioration).
 * Un vendredi sur deux de 14h à 15h30 pour une concertation technique **avancé**
