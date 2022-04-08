@@ -17,6 +17,9 @@ De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur
 5. [Contribuer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/KWb_VNRTTGGmbOcr9yUFxQ#)
 6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
 
+La présentation du contenu est aussi disponible en [vidéo](https://us06web.zoom.us/rec/share/nVxGmUauOudOJ_wqzNsSb2lYDOtoe0SxQWaDNRZbK9O6CY7HzxCcHDyX1ooh_9iF.YzScFwdVe3cRUGHL)
+(Code secret d’accès: .@Aq*Yh5).
+
 Voir aussi : [Tutoriels SemApps](https://pad.lescommuns.org/semapps-tutos) (En cours...)
 
 ### Où en est la communauté Semapps ?
