@@ -1,5 +1,3 @@
-![](https://s3.standard.indie.host/pad-lescommuns-org/uploads/upload_026a0fa600061e1aa5f9cc6180795920.png)
-
 Bienvenue dans la **formation SemApps (en français)**.<br>
 
 Dans cette formation, sont attendues 2 populations : 
@@ -24,8 +22,3 @@ Voir aussi : [Tutoriels SemApps](https://pad.lescommuns.org/semapps-tutos) (En c
 
 ### Où en est la communauté Semapps ?
 A n'importe quel moment, vous pourrez préciser vos compétences/connaissances sur Semapps sur ce [sondage](https://framadate.org/QxJavEYTdrD5bnQZ). Cela permettra à l'équipe de mieux connaitre la communauté et les efforts de vulgarisation nécessaires.
-
-Pour remplir ce sondage, vous pouvez vous aider de l'image ci-dessous. Elle représentant les différentes couches de contribution.
-
-![](https://s3.standard.indie.host/pad-lescommuns-org/uploads/upload_b5762e57186174220b54b250f4d678e6.png) <br>
-(Source : https://miro.com/app/board/o9J_l6FgKrw=/)
