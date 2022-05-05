@@ -6,7 +6,7 @@ Si vous ne connaissez pas SemApps, c'est par ici :
 
 # Comment contribuer ?
 Pour connaitre l'organisation de l'équipe, les réunions, etc... 
-* [[Je-decouvre-l'univers-de-la-contribution-à-SemApps]]
+* [[Univers-de-la-contribution-à-SemApps]]
 
 # CR de réunions
 Vous trouverez ci-dessous les liens vers les Comptes-rendus de réunion SemApps
