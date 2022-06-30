@@ -8,15 +8,15 @@ Si vous ne connaissez pas SemApps, c'est par ici :
 Pour connaitre l'organisation de l'équipe, les réunions, etc... 
 * [[Univers-de-la-contribution-à-SemApps]]
 
+# Les formations / débutants
+Vous êtes débutants et vous souhaitez nous aider ? Faites la formation SemApps ! Cette formation est aussi le lieu où se trouvent la majorité des documentations SemApps (hors https://semapps.org)
+ - [[Formation SemApps (en français)]]
+
 # CR de réunions
 Vous trouverez ci-dessous les liens vers les Comptes-rendus de réunion SemApps
  - [CR des réunions sprint review sur le forum de l'AV](https://forums.assemblee-virtuelle.org/c/projets/semapps/11)
  - [[Réunions gouvernance SemApps]]
  - [[Réunion pérennité économique et produit]]
-
-# Les formations / débutants
-Vous êtes débutants et vous souhaitez nous aider ? Faites la formation SemApps !
- - [[Formation SemApps (en français)]]
 
 # Actus
 Nous mettrons ci-dessous une liste de liens qui parlent de SemApps
