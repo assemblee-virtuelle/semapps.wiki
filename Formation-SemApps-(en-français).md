@@ -13,7 +13,7 @@ De 3. à 6. vous trouverez des liens permettant à un.e nouveau.elle developpeur
 3. [Pré-requis GIT](https://pad.lescommuns.org/HWTUEpTPQOiTgZUwaSWN1w#)
 4. [Installer SemApps en local (Démo)](https://pad.lescommuns.org/GbLfndEWSkauXKacC5KJQg#)
 5. [Contribuer au code de Semapps (briques techniques indispensables)](https://pad.lescommuns.org/ContributionSemapps)
-6. [Autres briques/notions annexes](https://pad.lescommuns.org/E6QpMiTISb-rbu6vyDPTwQ#)
+6. [Autres briques/notions annexes](https://pad.lescommuns.org/FormationSemApps-AutresNotionsConnexes)
 
 La présentation du contenu est aussi disponible en [vidéo](https://us06web.zoom.us/rec/share/nVxGmUauOudOJ_wqzNsSb2lYDOtoe0SxQWaDNRZbK9O6CY7HzxCcHDyX1ooh_9iF.YzScFwdVe3cRUGHL)
 (Code secret d’accès: .@Aq*Yh5).
